@@ -86,6 +86,13 @@
   "title": "The Current Mindset of US Investors",
   "uploaded_epoch": 0
  },
+ "12yvvcVBbHs": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[플러스 라이브]연말 랠리, 이번주에 달렸다...젠슨 황 청문회와 11월 고용",
+  "uploaded_epoch": 0
+ },
  "17aIDW7Qz4k": {
   "channel": "hkwowtv",
   "chars": 1010,
@@ -611,16 +618,6 @@
   "source": "caption",
   "title": "\"한국 도대체 왜 그래?\" 미국 곳곳서 불만 폭발…핵잠도 전작권도 '위기' | 이상은의 워싱턴나우",
   "uploaded_epoch": 1792379420
- },
- "IGPJOocA2pE": {
-  "channel": "hkwowtv",
-  "chars": 17524,
-  "duration_sec": 2636,
-  "lang": "whisper-small",
-  "ok": true,
-  "source": "audio",
-  "title": "[🔴10/16 #당잠사] 나스닥·S&P500 상승 전환 | 9월 PPI, 4년 6개월만에 최고 | 젠슨 황 “코어위브, 자본조달 비용 하락” | #코어위브 #엔비디아 #마이크론",
-  "uploaded_epoch": 1792098992
  },
  "IdMKvMCmvLs": {
   "channel": "hkwowtv",
@@ -1385,18 +1382,6 @@
   "source": "audio",
   "title": "[김현석의 월나우-10월22일] 빅테크 실적, AI 불안 지우나...스페이스X 이어 메타·테슬라도 | 테슬라 합병 프리미엄 30%? 2026-10-21 21:41",
   "uploaded_epoch": 1792618791
- },
- "eohKvS8IWa8": {
-  "channel": "hkgm",
-  "chars": 16695,
-  "coverage": 0.98,
-  "duration_sec": 2258,
-  "lang": "whisper-small",
-  "live_record": true,
-  "ok": true,
-  "source": "audio",
-  "title": "[김현석의 월나우-10월16일] 반도체 빼고 랠리, 젠슨 나서자 코어위브 5%↑...조정 끝? 데드캣 바운스? 2026-10-15 21:39",
-  "uploaded_epoch": 1792100322
  },
  "fQLpvhNjAN4": {
   "ok": false,
