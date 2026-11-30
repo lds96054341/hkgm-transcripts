@@ -41,6 +41,13 @@
   "title": "[김현석의 월나우-11월24일] 왕의 귀환…엔비디아 31%↑, 아직 다 끝난 건 아니다? \"하루 이틀 더 봐야\" 2026-11-24 07:04",
   "uploaded_epoch": 1795471333
  },
+ "-_eEj3VRc70": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[김현석의 월나우-12월1일] 모건스탠리 \"지를 때\"...커지는 연말 낙관론, S&P, 200일선 탈환 공방",
+  "uploaded_epoch": 0
+ },
  "-iiS_1t8enU": {
   "channel": "hkgm",
   "chars": 15076,
@@ -90,7 +97,7 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[플러스 라이브] 연말 랠리, 이번주에 달렸다...젠슨 황 청문회와 11월 고용",
+  "title": "[Plus Live] The Year-End Rally Depends on This Week... Jensen Huang’s Hearing and November Jobs R...",
   "uploaded_epoch": 0
  },
  "17aIDW7Qz4k": {
@@ -194,6 +201,13 @@
   "source": "caption",
   "title": "[🔴11/06 #당잠사] 중간선거발 AI 규제 공포…나스닥 조정국면 진입 | 미 3대지수·필라델피아반도체 모두 급락 | #엔비디아 #알파벳 #애플",
   "uploaded_epoch": 1793913907
+ },
+ "4z6UaaCqt6Y": {
+  "channel": "hkwowtv",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[🔴12/01 #당잠사] 기술주 강세…뉴욕증시 상승ㅣAI 통제불능 우려…앤트로픽, 차세대 모델 개발 연기ㅣSK하이닉스, 美 오하이오주 D램 공장 착공ㅣ#앤트로픽 #애플 #엔비디아",
+  "uploaded_epoch": 0
  },
  "5-cOs1VB5dE": {
   "channel": "hkgm",
@@ -396,7 +410,7 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[박신영의 개장전 요것만-11월30일] 커지는 연말 랠리 기대감...강세장 2막 시작?",
+  "title": "[Park Shin-young's Pre-Market Briefing - Nov 30] Growing Hopes for a Year-End Rally... The Start ...",
   "uploaded_epoch": 0
  },
  "BwszCRtx0Ag": {
@@ -1738,18 +1752,6 @@
   "title": "[박신영의 개장전 요것만-11월11일] 엔비디아 리스크에 코어위브가 구원투수 등장?...앤트로픽 IPO 불안은 지속",
   "uploaded_epoch": 1794409067
  },
- "q06z2xRjjnM": {
-  "channel": "hkgm",
-  "chars": 12721,
-  "coverage": 0.98,
-  "duration_sec": 1742,
-  "lang": "whisper-small",
-  "live_record": true,
-  "ok": true,
-  "source": "audio",
-  "title": "[김현석의 월나우-10월17일] 하루만에 끝난 데드켓 바운스? 커지는 'AI 피로 증후군' | 전쟁, 청산설까지...최악의 하루 2026-10-16 21:41",
-  "uploaded_epoch": 1792186887
- },
  "qMIF3dfOBCo": {
   "channel": "hkgm",
   "chars": 3822,
@@ -1761,6 +1763,13 @@
   "source": "audio",
   "title": "[박신영의 클로징벨 요것만-11월3일] 나스닥 1% 급락 | 오라클·마벨·루멘텀 동반 폭락 | 전통 산업주로 순환매 2026-11-02 21:32",
   "uploaded_epoch": 1793655107
+ },
+ "qfncnFm68UY": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[박신영의 클로징벨 요것만-12월1일] 앤트로픽 15% 상승...기술주 반등 주도",
+  "uploaded_epoch": 0
  },
  "sQq-MJkDE1E": {
   "channel": "hkgm",
