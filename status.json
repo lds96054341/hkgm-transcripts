@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-11-29T23:28:19+00:00",
- "last_run_kst": "2026-11-30 08:28:19 KST",
+ "last_run_utc": "2026-11-30T02:55:17+00:00",
+ "last_run_kst": "2026-11-30 11:55:17 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -116,7 +116,7 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 384.1,
+   "days_left": 383.9,
    "note": ""
   },
   "pot_provider": "ok",
