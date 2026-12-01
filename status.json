@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-01T10:08:57+00:00",
- "last_run_kst": "2026-12-01 19:08:57 KST",
+ "last_run_utc": "2026-12-01T10:39:19+00:00",
+ "last_run_kst": "2026-12-01 19:39:19 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -132,10 +132,10 @@
   "by_caption": 0,
   "failed": 11,
   "live_pending": 0,
-  "live_record": "월나우 확인 불가 — YouTube 봇 차단으로 녹음 실행이 채널을 확인하지 못함(YT_COOKIES 갱신 필요할 수 있음, https://github.com/lds96054341/hkgm-transcripts/actions/runs/46623076572)",
+  "live_record": "월나우 확인 불가 — YouTube 봇 차단으로 녹음 실행이 채널을 확인하지 못함(YT_COOKIES 갱신 필요할 수 있음, https://github.com/lds96054341/hkgm-transcripts/actions/runs/46624215554)",
   "whisper_errors": 0,
   "warnings": [
-   "월나우 확인 불가 — YouTube 봇 차단으로 녹음 실행이 채널을 확인하지 못함(YT_COOKIES 갱신 필요할 수 있음, https://github.com/lds96054341/hkgm-transcripts/actions/runs/46623076572)",
+   "월나우 확인 불가 — YouTube 봇 차단으로 녹음 실행이 채널을 확인하지 못함(YT_COOKIES 갱신 필요할 수 있음, https://github.com/lds96054341/hkgm-transcripts/actions/runs/46624215554)",
    "YouTube 봇 차단 — 자막 경로도 막힘(영상 1건, 음성 경로 2회). 쿠키 세션 무효화 또는 러너 IP 차단 — YT_COOKIES 시크릿 갱신이 필요할 수 있습니다.",
    "이번 회차 신규 수집 0건(실패 11건) — 리포트는 기사 기반으로 작성해야 합니다."
   ]
