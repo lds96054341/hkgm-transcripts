@@ -1568,16 +1568,6 @@
   "title": "[김현석의 브레이킹 뉴스] GDP 3분기 3.4%, 근원 PCE 0.3%",
   "uploaded_epoch": 1793277760
  },
- "igluu2vKOQc": {
-  "channel": "hkgm",
-  "chars": 374,
-  "duration_sec": 41,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "원화 강세의 배신",
-  "uploaded_epoch": 1792326639
- },
  "jMPtE2UQR0Y": {
   "channel": "hkgm",
   "chars": 5622,
@@ -2084,6 +2074,13 @@
   "lang": "ko",
   "ok": true,
   "title": "[2026 잭슨홀 생중계] 워시 의장 연설 집중분석 | 해설 박신영·황정수 뉴욕특파원",
+  "uploaded_epoch": 0
+ },
+ "yfVQUg1jTJc": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[박신영의 개장전 요것만-12월2일] 젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상",
   "uploaded_epoch": 0
  },
  "ygH3aqQozaE": {
