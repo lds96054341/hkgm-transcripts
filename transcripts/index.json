@@ -2078,10 +2078,13 @@
  },
  "yfVQUg1jTJc": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 11432,
+  "duration_sec": 1682,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월2일] 젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796223026
  },
  "ygH3aqQozaE": {
   "channel": "hkgm",
