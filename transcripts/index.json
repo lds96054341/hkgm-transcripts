@@ -327,10 +327,13 @@
  },
  "7Om3TgXmHUA": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 23153,
+  "duration_sec": 3362,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/03 #당잠사] 美 정재계 ‘워런 버핏’ 애도 물결…”정직” | 젠슨 황, 엔비디아 GTC 깜짝 등장 | 11월 민간 고용 예상 하회 | #엔비디아 #구글 #버크셔해서웨이",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796246909
  },
  "7dZAzfY5PB4": {
   "channel": "hkgm",
@@ -384,10 +387,13 @@
  },
  "9K1145eb-RE": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 5292,
+  "duration_sec": 734,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월3일] 엔비디아 리스크에 나스닥 고군분투...헬스·금융주는 강세",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796248023
  },
  "9ZUBCn5kCY0": {
   "channel": "hkgm",
@@ -2046,8 +2052,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월3일] 조정 예상해 온 비관론자...\"7500 넘으면 항복\" | 세일즈포스 시간 외 급락",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월3일] 조정 예상해 온 비관론자...\"7500 넘으면 항복\" | 세일즈포스 시간 외 급락 2026-12-03 07:19",
+  "uploaded_epoch": 1796247305
  },
  "y_YEJ_uTzTc": {
   "channel": "hkgm",
