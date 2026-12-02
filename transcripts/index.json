@@ -80,10 +80,13 @@
  },
  "0tmbPd_rOPg": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The End of the Strong Dollar Is in Sight",
-  "uploaded_epoch": 0
+  "chars": 471,
+  "duration_sec": 51,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "강달러 끝이 보인다",
+  "uploaded_epoch": 1795953633
  },
  "12PU2HvotsA": {
   "chars": 272,
@@ -95,10 +98,13 @@
  },
  "12yvvcVBbHs": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Plus Live] The Year-End Rally Depends on This Week... Jensen Huang’s Hearing and November Jobs R...",
-  "uploaded_epoch": 0
+  "chars": 8944,
+  "duration_sec": 1142,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[플러스 라이브] 연말 랠리, 이번주에 달렸다...젠슨 황 청문회와 11월 고용",
+  "uploaded_epoch": 1795990013
  },
  "17aIDW7Qz4k": {
   "channel": "hkwowtv",
@@ -164,10 +170,13 @@
  },
  "3QiDd9Q6j4Y": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Plus Live] 'Oracle of Omaha' Warren Buffett Passes Away... 6.1 Million% Cumulative Return Over 6...",
-  "uploaded_epoch": 0
+  "chars": 3924,
+  "duration_sec": 590,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[플러스 라이브]'오마하의 현인' 워렛 버핏 별세...60년간 누적수익률 610만%",
+  "uploaded_epoch": 1796176172
  },
  "3g6V0Pbts2I": {
   "channel": "hkgm",
@@ -395,16 +404,22 @@
  },
  "A_wUa1kwBrw": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young’s Pre-Market Checkout - December 1] Will Trump Acquire Nvidia Too?... Wall Stree...",
-  "uploaded_epoch": 0
+  "chars": 13957,
+  "duration_sec": 1874,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월1일] 트럼프, 엔비디아도 품나...산타랠리 외치는 월가",
+  "uploaded_epoch": 1796136884
  },
  "BtTgsh0Hl0E": {
   "channel": "hkgm",
+  "chars": 16275,
   "duration_sec": 2220,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Briefing - Nov 30] Growing Hopes for a Year-End Rally... The Start ...",
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-11월30일] 커지는 연말 랠리 기대감...강세장 2막 시작?",
   "uploaded_epoch": 1796050769
  },
  "BwszCRtx0Ag": {
@@ -433,9 +448,12 @@
  },
  "CQNXJx7L5BU": {
   "channel": "hkgm",
+  "chars": 5675,
   "duration_sec": 674,
-  "ok": false,
-  "title": "Why Wall Street's Optimism Makes No Sense | Wall Street Backbriefing",
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "월가의 낙관론이 말도 안되는 이유 | 월가백브리핑",
   "uploaded_epoch": 1795921212
  },
  "CsIkZEzNxiY": {
@@ -549,9 +567,12 @@
  },
  "GA3dLrQXMJU": {
   "channel": "hkgm",
+  "chars": 8695,
   "duration_sec": 1010,
-  "ok": false,
-  "title": "Rate Hike in 10 Days... Will December 2018 Repeat Itself? | Wall Street Back-briefing",
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "열흘 뒤면 금리 인상...2018년 12월 재현될까 | 월가백브리핑",
   "uploaded_epoch": 1795863602
  },
  "GHT2uEfRoz8": {
@@ -796,10 +817,13 @@
  },
  "MvwuqXhhCEw": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Trump Administration's Absurd Blame Game: \"Why Do You Produce So Much and Make Us Consume It?\" | ...",
-  "uploaded_epoch": 0
+  "chars": 14828,
+  "duration_sec": 1601,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "트럼프 정부의 황당한 남탓 \"왜 생산을 많이 해서 우리가 소비하게 만드나\"ㅣ이상은의 워싱턴나우",
+  "uploaded_epoch": 1796010009
  },
  "N5ATdKss8Pw": {
   "ok": false,
@@ -1110,10 +1134,13 @@
  },
  "UWBUd4YF5uk": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Dec. 02 Global Market Update in 1 Minute✅ #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket ...",
-  "uploaded_epoch": 0
+  "chars": 888,
+  "duration_sec": 95,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 02일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
+  "uploaded_epoch": 1796166786
  },
  "V0FVQ_hBk80": {
   "channel": "hkwowtv",
@@ -1197,17 +1224,23 @@
  },
  "YhxppNV2IQc": {
   "channel": "hkgm",
+  "chars": 14001,
   "duration_sec": 1588,
-  "ok": false,
-  "title": "Aschenbrenner’s AI Superintelligence Warning: \"SI Destruction, Not Even Musk Is Safe\" | Wall Stre...",
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "아셴브레너의 AI 초지능 경고...\"SI 파괴, 머스크도 못 피해\" | 월가백브리핑",
   "uploaded_epoch": 1795834839
  },
  "YimDIY5htXM": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 2nd Issue Inside⭐ #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #GlobalKeyIssues",
-  "uploaded_epoch": 0
+  "chars": 450,
+  "duration_sec": 55,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 02일 이슈인사이드⭐ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1796172744
  },
  "Ytd52XDFj84": {
   "channel": "hkgm",
@@ -1359,10 +1392,13 @@
  },
  "dIJfpt2dUf0": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "There Are No Called Strikes in Investing",
-  "uploaded_epoch": 0
+  "chars": 725,
+  "duration_sec": 64,
+  "lang": "ko",
+  "ok": true,
+  "source": "caption",
+  "title": "투자에는 루킹 삼진이 없다",
+  "uploaded_epoch": 1796196680
  },
  "dRvE3GG9GBM": {
   "channel": "hkgm",
@@ -1408,10 +1444,13 @@
  },
  "fJdltiz4R_4": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Closing Bell Brief - Dec 2] AI stocks rally across the board... \"Volatility to...",
-  "uploaded_epoch": 0
+  "chars": 4530,
+  "duration_sec": 618,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 클로징벨 요것만-12월2일] AI주 일제히 급등...\"변동성은 지속될 것\"",
+  "uploaded_epoch": 1796161412
  },
  "fQLpvhNjAN4": {
   "ok": false,
@@ -1423,10 +1462,10 @@
  },
  "fxQXeluelzY": {
   "channel": "hkgm",
-  "duration_sec": 0,
+  "duration_sec": 44,
   "ok": false,
   "title": "워런 버핏 별세, 전설의 첫 투자",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796181334
  },
  "gF88nUCqK-w": {
   "channel": "hkwowtv",
@@ -1474,10 +1513,13 @@
  },
  "hxOZgkcMztI": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Is a Bull Market Without Tech Stocks Possible? | Kim Hyun-seok's Wall Now Weekly Q",
-  "uploaded_epoch": 0
+  "chars": 6591,
+  "duration_sec": 776,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "기술주 없는 강세장은 가능할까ㅣ김현석의 월나우 위클리Q",
+  "uploaded_epoch": 1795990861
  },
  "i1pUe8llLvA": {
   "channel": "hkwowtv",
@@ -1789,10 +1831,13 @@
  },
  "qfncnFm68UY": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Closing Bell Brief - Dec 1] Anthropic surges 15%... leading the tech stock reb...",
-  "uploaded_epoch": 0
+  "chars": 4790,
+  "duration_sec": 633,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 클로징벨 요것만-12월1일] 앤트로픽 15% 상승...기술주 반등 주도",
+  "uploaded_epoch": 1796075382
  },
  "sQq-MJkDE1E": {
   "channel": "hkgm",
@@ -2043,10 +2088,13 @@
  },
  "ygH3aqQozaE": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "How AI Advancements Are Impacting Cybersecurity | Park Shin-young's Wall Street Anatomy",
-  "uploaded_epoch": 0
+  "chars": 5410,
+  "duration_sec": 699,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "AI 발전이 사이버 보안에 어떤 영향을 미치는지 알아봤습니다 | 박신영의 월가아나토미",
+  "uploaded_epoch": 1796173220
  },
  "zJpiWkFXTyA": {
   "channel": "hkwowtv",
