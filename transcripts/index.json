@@ -1560,8 +1560,7 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "pending": "live",
-  "title": "[김현석의 월나우-12월4일] 암호체계 뒤흔든 AI...비트코인 데드크로스 발생, JPM \"랠리 아닌 바운스\" 2026-12-04 07:18",
+  "title": "[김현석의 월나우-12월4일] 암호체계 뒤흔든 AI...JPM “랠리 아닌 바운스” vs 골드만 “더 팔게 없다”",
   "uploaded_epoch": 1796334243
  },
  "iZ1Fj1_38UQ": {
@@ -1782,6 +1781,14 @@
   "title": "[🔴10/21 #당잠사] 스페이스X·넷플릭스·앤트로픽 실적발표ㅣ파키스탄 “美·이란에 타협안 제시”…국제유가 하락ㅣ中 빅테크, 엔비디아 칩 주문ㅣ#엔비디아 #스페이스x #넷플릭스",
   "uploaded_epoch": 1792530582
  },
+ "nUb1jCsO0IM": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "pending": "upcoming",
+  "title": "[김현석의 브레이킹 뉴스] 11월 고용보고서 발표! 12월 4일 22시 30분 L.I.V.E",
+  "uploaded_epoch": 1796337874
+ },
  "njLtgiwcr7g": {
   "channel": "hkgm",
   "duration_sec": 2094,
@@ -1920,16 +1927,6 @@
  "ugFWgZTMmco": {
   "ok": false,
   "title": "[박신영의 개장전요것만-8월26일] 반도체 야심 드러낸 오픈AI..엔비디아 고객에서 경쟁사로 | 美 반도체 규제 허찌른 화웨이"
- },
- "v-4aIlQwAWE": {
-  "channel": "hkwowtv",
-  "chars": 766,
-  "duration_sec": 85,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "10월 20일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
-  "uploaded_epoch": 1792451368
  },
  "v5ng9PqOAlo": {
   "channel": "hkgm",
