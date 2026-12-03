@@ -930,10 +930,13 @@
  },
  "QMTCzmQ8kbY": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 15117,
+  "duration_sec": 2076,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월3일] \"메모리 공급난, 더 길어진다\"...코인 급락에 웃는 섹터는",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796309819
  },
  "Qbohameg3R0": {
   "channel": "hkgm",
@@ -1695,10 +1698,13 @@
  },
  "lCepM4E-VLY": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The Economics of Tesla's Over-Spec | Kim In-yeop's Silicon Valley Now",
-  "uploaded_epoch": 0
+  "chars": 6177,
+  "duration_sec": 722,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "테슬라가 보여준 오버스펙의 경제학ㅣ김인엽의 실리콘밸리나우",
+  "uploaded_epoch": 1796288411
  },
  "lN4c3XgcFS4": {
   "channel": "hkgm",
