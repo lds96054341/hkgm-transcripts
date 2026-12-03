@@ -1558,10 +1558,13 @@
  },
  "iMdcLYdLpao": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 14283,
+  "duration_sec": 1865,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[김현석의 월나우-12월4일] 암호체계 뒤흔든 AI...JPM “랠리 아닌 바운스” vs 골드만 “더 팔게 없다”",
-  "uploaded_epoch": 1796334243
+  "uploaded_epoch": 1796337825
  },
  "iZ1Fj1_38UQ": {
   "channel": "hkgm",
