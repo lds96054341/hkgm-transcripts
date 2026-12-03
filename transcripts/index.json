@@ -357,10 +357,13 @@
  },
  "7psbyr6mxfA": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 21461,
+  "duration_sec": 3228,
+  "lang": "whisper-small",
+  "ok": true,
+  "source": "audio",
   "title": "[🔴12/04 #당잠사] 젠슨 황, 美 상원 공개 청문회ㅣ美 NSA·빅테크 “AI·양자 위협에 암호체계 개편해야”ㅣ양자컴 급등·비트코인 13% 급락ㅣ#엔비디아 #SPCX #비트코인",
-  "uploaded_epoch": 1796329212
+  "uploaded_epoch": 1796333166
  },
  "8-A1yMnC06E": {
   "channel": "hkgm",
@@ -1199,10 +1202,13 @@
  },
  "XdKH0i3JaOA": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 7157,
+  "duration_sec": 989,
+  "lang": "whisper-small",
+  "ok": true,
+  "source": "audio",
   "title": "[박신영의 클로징벨 요것만-12월4일] 비트코인 급락에 흔들린 뉴욕증시...반도체·사이버보안주 선방",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796334566
  },
  "Xr-xw6KaThk": {
   "channel": "hkgm",
