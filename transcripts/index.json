@@ -60,10 +60,13 @@
  },
  "-inJK_5aqK0": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 3rd Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 463,
+  "duration_sec": 59,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 03일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1796255057
  },
  "-n210dvK4GQ": {
   "channel": "hkgm",
@@ -674,10 +677,13 @@
  },
  "IoDtwNpUeds": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Jensen Huang Hearing: Is NVIDIA in Trouble?",
-  "uploaded_epoch": 0
+  "chars": 495,
+  "duration_sec": 67,
+  "lang": "ko",
+  "ok": true,
+  "source": "caption",
+  "title": "젠슨 황 청문회, 엔비디아 괜찮을까",
+  "uploaded_epoch": 1796254212
  },
  "Isrglm5aKvA": {
   "channel": "hkgm",
