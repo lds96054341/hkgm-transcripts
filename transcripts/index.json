@@ -1578,10 +1578,13 @@
  },
  "iJMAYYKhtAc": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 11358,
+  "duration_sec": 2131,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "'월가의 암살자' 파미 콰디르 그가 찍은 한국 중소형주 | 직격인터뷰",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796425224
  },
  "iMdcLYdLpao": {
   "channel": "hkgm",
