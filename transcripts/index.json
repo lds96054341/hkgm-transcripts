@@ -857,6 +857,13 @@
   "title": "[박신영의 개장전 요것만-11월3일] 저가매수 유입...반도체 생명력 어디까지?",
   "uploaded_epoch": 1793717592
  },
+ "ODYfK9a58go": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[Park Shin-young's Pre-Market Briefing - Dec 4] AI Sell-Off Spreads Amid OpenAI and Jensen Huang ...",
+  "uploaded_epoch": 0
+ },
  "OXuK3RMcBMs": {
   "channel": "hkgm",
   "chars": 17691,
@@ -1660,16 +1667,6 @@
   "title": "[🔴11/03 #당잠사] 애플·팔란티어 실적발표 | 이란 대통령 “美 협상 권한 부여받아”…국제유가 7%대 급락 | 앤트로픽, 분기 매출 12배 급증 | #메타 #앤트로픽 #오라클",
   "uploaded_epoch": 1793654615
  },
- "jprajFiODyE": {
-  "channel": "hkgm",
-  "chars": 16205,
-  "duration_sec": 2241,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 개장전요것만-10월20일] AI 탄광의 카나리아...회사채, 한국, 중국",
-  "uploaded_epoch": 1792504894
- },
  "k0uy1rABZbY": {
   "channel": "hkwowtv",
   "chars": 23862,
@@ -1788,8 +1785,7 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "pending": "upcoming",
-  "title": "[김현석의 브레이킹 뉴스] 11월 고용보고서 발표! 12월 4일 22시 30분 L.I.V.E",
+  "title": "[Kim Hyun-seok's Breaking News] Unexpected Decline in Employment... Unemployment Rate Falls",
   "uploaded_epoch": 1796337874
  },
  "njLtgiwcr7g": {
