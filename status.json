@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-04T11:13:19+00:00",
- "last_run_kst": "2026-12-04 20:13:19 KST",
+ "last_run_utc": "2026-12-04T11:24:24+00:00",
+ "last_run_kst": "2026-12-04 20:24:24 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -79,7 +79,7 @@
    "id": "fxQXeluelzY",
    "channel": "hkgm",
    "state": "no_subtitle",
-   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || 받아쓰기 결과가 비어 있음"
+   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] WARNING: [youtube] fxQXeluelzY: Unable to download webpage:  / ERROR: [youtube] fxQXeluelzY: This content isn’t available. | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] fxQXeluelzY: This content isn’t available. | [audio/web_safari] WARNING: [youtube] fxQXeluelzY: Unable to download webpage:  / ERROR: [youtube] fxQXeluelzY: Video unavailable. This content isn’t available. | [audio/mweb] WARNING: [youtube] fxQXeluelzY: Unable to download webpage:  / ERROR: [youtube] fxQXeluelzY: Video unavailable. This content isn’t available."
   },
   {
    "id": "3QiDd9Q6j4Y",
@@ -134,7 +134,7 @@
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.8 ejs=0.8.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.8 ejs=0.8.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
   "bot_blocked": 0,
   "caption_bot_blocked": 0,
