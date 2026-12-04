@@ -446,8 +446,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월5일] 오픈AI가 망친 반등, 젠슨 황 다시 사임?...\"AI, 터지는 게 아니라 꺼진다\"",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월5일] 오픈AI가 망친 반등, 젠슨 황 다시 사임?...\"AI, 터지는 게 아니라 꺼진다\" 2026-12-05 07:18",
+  "uploaded_epoch": 1796420853
  },
  "BtTgsh0Hl0E": {
   "channel": "hkgm",
@@ -1257,10 +1258,13 @@
  },
  "ZxvahVitN1c": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 6613,
+  "duration_sec": 911,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월5일] 다급해진 오픈AI, 전략 대전환...오라클, 25년만 최악 수익률 위기",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796421115
  },
  "_CgyHlZytc4": {
   "channel": "hkgm",
