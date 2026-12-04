@@ -859,10 +859,13 @@
  },
  "ODYfK9a58go": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Briefing - Dec 4] AI Sell-Off Spreads Amid OpenAI and Jensen Huang ...",
-  "uploaded_epoch": 0
+  "chars": 12351,
+  "duration_sec": 1664,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월4일] 오픈AI·젠슨 황 쇼크에 AI 매도세 확산",
+  "uploaded_epoch": 1796395867
  },
  "OXuK3RMcBMs": {
   "channel": "hkgm",
@@ -1783,10 +1786,13 @@
  },
  "nUb1jCsO0IM": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Kim Hyun-seok's Breaking News] Unexpected Decline in Employment... Unemployment Rate Falls",
-  "uploaded_epoch": 1796337874
+  "chars": 6342,
+  "duration_sec": 971,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[김현석의 브레이킹 뉴스] 예상외 고용 감소...실업률은 하락",
+  "uploaded_epoch": 1796391822
  },
  "njLtgiwcr7g": {
   "channel": "hkgm",
