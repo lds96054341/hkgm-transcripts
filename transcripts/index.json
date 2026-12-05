@@ -1568,10 +1568,13 @@
  },
  "iKm8MiWG__k": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Silicon Valley Cheering for Xi Jinping... And the AI Emergency Alerts Appearing in the U.S. | Wal...",
-  "uploaded_epoch": 0
+  "chars": 11578,
+  "duration_sec": 1326,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "시진핑 응원하는 실리콘밸리...그리고 미국에 등장한 AI 재난문자 | 월가백브리핑",
+  "uploaded_epoch": 1796439613
  },
  "iMdcLYdLpao": {
   "channel": "hkgm",
