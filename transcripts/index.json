@@ -1294,16 +1294,6 @@
   "title": "[박신영의 클로징벨 요것만-11월 14일]\"AI 대변인이 사라졌다\"…AMD·브로드컴도 급락",
   "uploaded_epoch": 1794606681
  },
- "aNoXsBdK9W0": {
-  "channel": "hkwowtv",
-  "chars": 989,
-  "duration_sec": 113,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "10월 21일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
-  "uploaded_epoch": 1792539744
- },
  "aUI0niJuD4g": {
   "channel": "hkwowtv",
   "chars": 826,
@@ -1407,16 +1397,6 @@
   "source": "caption",
   "title": "청약 6배 몰렸다는 사상 최대 IPO 프리뷰 | 월가백브리핑",
   "uploaded_epoch": 1794711609
- },
- "cx_0RmUhE1E": {
-  "channel": "hkgm",
-  "chars": 6947,
-  "duration_sec": 905,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "AI 폭락 시그널? 닷컴버블 때와 '이게' 같고, '이게' 다릅니다 | 박신영의 월가아나토미",
-  "uploaded_epoch": 1792544409
  },
  "dIJfpt2dUf0": {
   "channel": "hkgm",
@@ -1585,6 +1565,13 @@
   "source": "caption",
   "title": "'월가의 암살자' 파미 콰디르 그가 찍은 한국 중소형주 | 직격인터뷰",
   "uploaded_epoch": 1796425224
+ },
+ "iKm8MiWG__k": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "Silicon Valley Cheering for Xi Jinping... And the AI Emergency Alerts Appearing in the U.S. | Wal...",
+  "uploaded_epoch": 0
  },
  "iMdcLYdLpao": {
   "channel": "hkgm",
