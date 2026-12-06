@@ -1,10 +1,10 @@
 {
- "last_run_utc": "2026-12-06T13:20:59+00:00",
- "last_run_kst": "2026-12-06 22:20:59 KST",
+ "last_run_utc": "2026-12-06T20:36:04+00:00",
+ "last_run_kst": "2026-12-07 05:36:04 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
-   "listed": 1,
+   "listed": 2,
    "list_error": ""
   },
   "hkgm": {
@@ -15,6 +15,12 @@
  },
  "results": [
   {
+   "id": "In1IVhmZ3pw",
+   "channel": "hkwowtv",
+   "state": "no_subtitle",
+   "error": "ted format is not available\n || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o"
+  },
+  {
    "id": "7psbyr6mxfA",
    "channel": "hkwowtv",
    "state": "cached"
@@ -22,10 +28,7 @@
   {
    "id": "v09FtelwLpk",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 547
+   "state": "cached"
   },
   {
    "id": "QAZKuEMeToE",
@@ -98,7 +101,7 @@
    "state": "cached"
   }
  ],
- "whisper_used": 0,
+ "whisper_used": 1,
  "health": {
   "cookie": {
    "status": "ok",
@@ -116,21 +119,24 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 377.5,
+   "days_left": 377.2,
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
-  "bot_blocked": 0,
-  "caption_bot_blocked": 0,
+  "bot_blocked": 1,
+  "caption_bot_blocked": 1,
   "audio_disabled": false,
-  "fetched": 1,
-  "by_caption": 1,
-  "failed": 0,
+  "fetched": 0,
+  "by_caption": 0,
+  "failed": 1,
   "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
-  "warnings": []
+  "warnings": [
+   "YouTube 봇 차단 — 자막 경로도 막힘(영상 1건, 음성 경로 1회). 쿠키 세션 무효화 또는 러너 IP 차단 — YT_COOKIES 시크릿 갱신이 필요할 수 있습니다.",
+   "이번 회차 신규 수집 0건(실패 1건) — 리포트는 기사 기반으로 작성해야 합니다."
+  ]
  }
 }
