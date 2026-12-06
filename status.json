@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-06T20:38:42+00:00",
- "last_run_kst": "2026-12-07 05:38:42 KST",
+ "last_run_utc": "2026-12-06T22:14:14+00:00",
+ "last_run_kst": "2026-12-07 07:14:14 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -17,13 +17,25 @@
   {
    "id": "In1IVhmZ3pw",
    "channel": "hkwowtv",
-   "state": "live_pending",
-   "error": "LIVE: 라이브 진행 중 — 방송이 끝난 뒤 다음 실행에서 다시 시도"
+   "state": "no_subtitle",
+   "error": "ted format is not available\n || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] In1IVhmZ3pw: Sign in to confirm you’re not a bot. This helps protect o"
   },
   {
    "id": "7psbyr6mxfA",
    "channel": "hkwowtv",
    "state": "cached"
+  },
+  {
+   "id": "AbDEOduB5sM",
+   "channel": "hkgm",
+   "state": "no_subtitle",
+   "error": "ted format is not available\n || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] AbDEOduB5sM: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] AbDEOduB5sM: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] AbDEOduB5sM: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] AbDEOduB5sM: Sign in to confirm you’re not a bot. This helps protect o"
+  },
+  {
+   "id": "pWRjzBUaEJQ",
+   "channel": "hkgm",
+   "state": "no_subtitle",
+   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || 봇 차단 2회로 이번 회차 받아쓰기 중단"
   },
   {
    "id": "v09FtelwLpk",
@@ -89,19 +101,9 @@
    "id": "9K1145eb-RE",
    "channel": "hkgm",
    "state": "cached"
-  },
-  {
-   "id": "yfVQUg1jTJc",
-   "channel": "hkgm",
-   "state": "cached"
-  },
-  {
-   "id": "dIJfpt2dUf0",
-   "channel": "hkgm",
-   "state": "cached"
   }
  ],
- "whisper_used": 0,
+ "whisper_used": 2,
  "health": {
   "cookie": {
    "status": "ok",
@@ -119,21 +121,24 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 377.2,
+   "days_left": 377.1,
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
-  "bot_blocked": 0,
-  "caption_bot_blocked": 0,
-  "audio_disabled": false,
+  "bot_blocked": 2,
+  "caption_bot_blocked": 2,
+  "audio_disabled": true,
   "fetched": 0,
   "by_caption": 0,
-  "failed": 0,
-  "live_pending": 1,
+  "failed": 3,
+  "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
-  "warnings": []
+  "warnings": [
+   "YouTube 봇 차단 — 자막 경로도 막힘(영상 2건, 음성 경로 2회). 쿠키 세션 무효화 또는 러너 IP 차단 — YT_COOKIES 시크릿 갱신이 필요할 수 있습니다.",
+   "이번 회차 신규 수집 0건(실패 3건) — 리포트는 기사 기반으로 작성해야 합니다."
+  ]
  }
 }
