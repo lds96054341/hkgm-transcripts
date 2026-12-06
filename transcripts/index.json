@@ -1903,10 +1903,13 @@
  },
  "v09FtelwLpk": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The Real Reason Musk is Rushing the Merger",
-  "uploaded_epoch": 0
+  "chars": 547,
+  "duration_sec": 54,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "머스크가 합병을 서두르는 진짜 이유",
+  "uploaded_epoch": 1796558436
  },
  "v5ng9PqOAlo": {
   "channel": "hkgm",
