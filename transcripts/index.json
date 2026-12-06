@@ -432,10 +432,13 @@
  },
  "AbDEOduB5sM": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 8272,
+  "duration_sec": 1190,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[플러스 라이브] 뉴욕 증시 하루 23시간 거래...내년이 더 걱정인 Fed 긴축",
-  "uploaded_epoch": 1796594538
+  "uploaded_epoch": 1796596343
  },
  "BPGjr86Tmew": {
   "channel": "hkgm",
