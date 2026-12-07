@@ -1887,10 +1887,13 @@
  },
  "u0xTLytQbGw": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 24238,
+  "duration_sec": 3258,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/08 #당잠사] 테슬라·스페이스X 합병 무산 | 번스타인, 마이크론 목표가 하향 | 필라델피아반도체 하락 | #엔비디아 #스페이스X #테슬라",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796682024
  },
  "uOQKfOjyBcI": {
   "channel": "hkgm",
