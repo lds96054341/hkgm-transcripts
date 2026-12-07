@@ -265,10 +265,13 @@
  },
  "6NhHohTf9A4": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 12714,
+  "duration_sec": 1348,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "'대마불사' 베팅한 젠슨황…미중갈등에 치이는 한국 반도체 | 이상은의 워싱턴나우",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796615401
  },
  "6TeOB8Kiv20": {
   "channel": "hkwowtv",
