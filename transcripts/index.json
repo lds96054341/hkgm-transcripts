@@ -1783,8 +1783,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월8일] 엔비디아 중국과 비밀 합의? | 마이크론 등급 하향...그런데 \"반도체 강세\" 돌아선 MS",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월8일] 엔비디아 중국과 비밀 합의? | 마이크론 등급 하향...그런데 \"반도체 강세\" 돌아선 MS 2026-12-08 07:18",
+  "uploaded_epoch": 1796679432
  },
  "ozMJS8ChedM": {
   "channel": "hkgm",
@@ -1882,10 +1883,13 @@
  },
  "tgBOWwsDos4": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 7558,
+  "duration_sec": 1000,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월8일] 젠슨황 대신 러트닉이 희생하나 | 테슬라 ·스페이스X 내년 합병 추진?",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796680259
  },
  "uOQKfOjyBcI": {
   "channel": "hkgm",
