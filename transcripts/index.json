@@ -78,10 +78,13 @@
  },
  "0UOXe-dTrbk": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[박신영의 개장전 요것만-12월8일] Fed 금리 인상은 실수 | 엔비디아 자사주 매입 발목?",
-  "uploaded_epoch": 0
+  "chars": 15163,
+  "duration_sec": 1931,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월8일] \"Fed 금리 인상은 실수\" | 엔비디아 자사주 매입 발목?",
+  "uploaded_epoch": 1796741843
  },
  "0tmbPd_rOPg": {
   "channel": "hkgm",
