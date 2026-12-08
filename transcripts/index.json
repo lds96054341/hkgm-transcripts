@@ -1012,6 +1012,18 @@
   "title": "중간선거 뒤 이란 때린다 vs 안 때린다 | 월가백브리핑",
   "uploaded_epoch": 1793446221
  },
+ "S60jbNrpquY": {
+  "channel": "hkgm",
+  "chars": 14838,
+  "coverage": 0.98,
+  "duration_sec": 2164,
+  "lang": "whisper-small",
+  "live_record": true,
+  "ok": true,
+  "source": "audio",
+  "title": "[김현석의 월나우-12월9일] 조용했던 FOMC 전날...매파적 인상→2018년 악몽, 비둘기파 인상→산타 랠리? 2026-12-09 07:12",
+  "uploaded_epoch": 1796767875
+ },
  "SBUPE775CgM": {
   "channel": "hkwowtv",
   "chars": 765,
