@@ -1,10 +1,10 @@
 {
- "last_run_utc": "2026-12-08T23:16:19+00:00",
- "last_run_kst": "2026-12-09 08:16:19 KST",
+ "last_run_utc": "2026-12-08T23:36:01+00:00",
+ "last_run_kst": "2026-12-09 08:36:01 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
-   "listed": 7,
+   "listed": 6,
    "list_error": ""
   },
   "hkgm": {
@@ -17,42 +17,22 @@
   {
    "id": "XTbCEp_kMBU",
    "channel": "hkwowtv",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 469
-  },
-  {
-   "id": "iz2YrOsrinA",
-   "channel": "hkwowtv",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 602
+   "state": "cached"
   },
   {
    "id": "jXMf_t5HmmA",
    "channel": "hkwowtv",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 485
+   "state": "cached"
   },
   {
    "id": "5ZV3XFsWO1U",
    "channel": "hkwowtv",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 885
+   "state": "cached"
   },
   {
    "id": "bE52WQQUq5Q",
    "channel": "hkwowtv",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 24867
+   "state": "cached"
   },
   {
    "id": "E1us0EF1xeI",
@@ -65,17 +45,9 @@
    "state": "cached"
   },
   {
-   "id": "S60jbNrpquY",
-   "channel": "hkgm",
-   "state": "cached"
-  },
-  {
    "id": "zLpPF6SwFhs",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 4380
+   "state": "cached"
   },
   {
    "id": "0UOXe-dTrbk",
@@ -141,6 +113,11 @@
    "id": "ZxvahVitN1c",
    "channel": "hkgm",
    "state": "cached"
+  },
+  {
+   "id": "ODYfK9a58go",
+   "channel": "hkgm",
+   "state": "cached"
   }
  ],
  "whisper_used": 0,
@@ -165,13 +142,13 @@
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
   "bot_blocked": 0,
   "caption_bot_blocked": 0,
   "audio_disabled": false,
-  "fetched": 6,
-  "by_caption": 6,
+  "fetched": 0,
+  "by_caption": 0,
   "failed": 0,
   "live_pending": 0,
   "live_record": "ok",
