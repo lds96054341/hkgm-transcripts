@@ -223,10 +223,13 @@
  },
  "5ZV3XFsWO1U": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 9th Global Market Update in 1 Minute✅ #WhileYouWereSleeping #GoodMorningHankyungGlobalMa...",
-  "uploaded_epoch": 0
+  "chars": 885,
+  "duration_sec": 100,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 09일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
+  "uploaded_epoch": 1796769083
  },
  "5hrxzHh5evk": {
   "channel": "hkgm",
@@ -1215,6 +1218,16 @@
   "title": "[김현석의 월나우-11월6일] 투매, 패닉...나스닥 -5.5%...골드만 \"매수세 안 보여\" | 반도체 고점 6월이었다? 2026-11-05 22:09",
   "uploaded_epoch": 1793916449
  },
+ "XTbCEp_kMBU": {
+  "channel": "hkwowtv",
+  "chars": 469,
+  "duration_sec": 57,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 09일 이슈인사이드✨ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1796771647
+ },
  "XTimReAM6rw": {
   "channel": "hkgm",
   "chars": 18631,
@@ -1355,10 +1368,13 @@
  },
  "bE52WQQUq5Q": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 24867,
+  "duration_sec": 3302,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/09 #당잠사]뉴욕증시, 3거래일 만에 반등ㅣ엔비디아 칩 유출 추가 기소ㅣ\"이란, 100일 응징의 시간\"ㅣ\"AI, 인간 통제 벗어나고 있어\"ㅣ#엔비디아 #MSFT #아마존",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796765237
  },
  "bEApLcAJsl0": {
   "channel": "hkwowtv",
@@ -1626,6 +1642,16 @@
   "title": "[김현석의 브레이킹 뉴스] GDP 3분기 3.4%, 근원 PCE 0.3%",
   "uploaded_epoch": 1793277760
  },
+ "iz2YrOsrinA": {
+  "channel": "hkwowtv",
+  "chars": 602,
+  "duration_sec": 75,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 09일 이슈인사이드⭐ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1796771509
+ },
  "jMPtE2UQR0Y": {
   "channel": "hkgm",
   "chars": 5622,
@@ -1638,10 +1664,13 @@
  },
  "jXMf_t5HmmA": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 9 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #KeyGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 485,
+  "duration_sec": 62,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 09일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1796771076
  },
  "jYCUaFdAGUw": {
   "channel": "hkwowtv",
@@ -2197,10 +2226,13 @@
  },
  "zLpPF6SwFhs": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Closing Bell Briefing - Dec 9] \"Defending Against AI Attacks is the New Invest...",
-  "uploaded_epoch": 0
+  "chars": 4380,
+  "duration_sec": 594,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 클로징벨 요것만-12월9일] \"AI 공격 방어가 새로운 투자 테마\"...사이버보안주, 상승 주도",
+  "uploaded_epoch": 1796766031
  },
  "zPHo12Jn4pA": {
   "channel": "hkgm",

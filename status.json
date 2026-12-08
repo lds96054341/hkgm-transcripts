@@ -1,10 +1,10 @@
 {
- "last_run_utc": "2026-12-08T23:11:18+00:00",
- "last_run_kst": "2026-12-09 08:11:18 KST",
+ "last_run_utc": "2026-12-08T23:16:19+00:00",
+ "last_run_kst": "2026-12-09 08:16:19 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
-   "listed": 5,
+   "listed": 7,
    "list_error": ""
   },
   "hkgm": {
@@ -15,22 +15,44 @@
  },
  "results": [
   {
+   "id": "XTbCEp_kMBU",
+   "channel": "hkwowtv",
+   "state": "fetched",
+   "source": "caption",
+   "lang": "ko-orig",
+   "chars": 469
+  },
+  {
+   "id": "iz2YrOsrinA",
+   "channel": "hkwowtv",
+   "state": "fetched",
+   "source": "caption",
+   "lang": "ko-orig",
+   "chars": 602
+  },
+  {
    "id": "jXMf_t5HmmA",
    "channel": "hkwowtv",
-   "state": "no_subtitle",
-   "error": "b_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] jXMf_t5HmmA: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] jXMf_t5HmmA: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] jXMf_t5HmmA: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] jXMf_t5HmmA: Sign in to confirm you’re not a bot. This helps protect o"
+   "state": "fetched",
+   "source": "caption",
+   "lang": "ko-orig",
+   "chars": 485
   },
   {
    "id": "5ZV3XFsWO1U",
    "channel": "hkwowtv",
-   "state": "no_subtitle",
-   "error": "b_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 5ZV3XFsWO1U: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 5ZV3XFsWO1U: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 5ZV3XFsWO1U: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 5ZV3XFsWO1U: Sign in to confirm you’re not a bot. This helps protect o"
+   "state": "fetched",
+   "source": "caption",
+   "lang": "ko-orig",
+   "chars": 885
   },
   {
    "id": "bE52WQQUq5Q",
    "channel": "hkwowtv",
-   "state": "no_subtitle",
-   "error": "[mweb] for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nWARNING: No video formats found!\nWARNING: Requested format is not available\n || 봇 차단 2회로 이번 회차 받아쓰기 중단"
+   "state": "fetched",
+   "source": "caption",
+   "lang": "ko-orig",
+   "chars": 24867
   },
   {
    "id": "E1us0EF1xeI",
@@ -50,8 +72,10 @@
   {
    "id": "zLpPF6SwFhs",
    "channel": "hkgm",
-   "state": "no_subtitle",
-   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || 봇 차단 2회로 이번 회차 받아쓰기 중단"
+   "state": "fetched",
+   "source": "caption",
+   "lang": "ko-orig",
+   "chars": 4380
   },
   {
    "id": "0UOXe-dTrbk",
@@ -119,7 +143,7 @@
    "state": "cached"
   }
  ],
- "whisper_used": 2,
+ "whisper_used": 0,
  "health": {
   "cookie": {
    "status": "ok",
@@ -141,20 +165,17 @@
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
+  "js_runtime": "ok deno=2.9.8 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
   "ejs_failures": 0,
-  "bot_blocked": 2,
-  "caption_bot_blocked": 1,
-  "audio_disabled": true,
-  "fetched": 0,
-  "by_caption": 0,
-  "failed": 4,
+  "bot_blocked": 0,
+  "caption_bot_blocked": 0,
+  "audio_disabled": false,
+  "fetched": 6,
+  "by_caption": 6,
+  "failed": 0,
   "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
-  "warnings": [
-   "YouTube 봇 차단 — 자막 경로도 막힘(영상 1건, 음성 경로 2회). 쿠키 세션 무효화 또는 러너 IP 차단 — YT_COOKIES 시크릿 갱신이 필요할 수 있습니다.",
-   "이번 회차 신규 수집 0건(실패 4건) — 리포트는 기사 기반으로 작성해야 합니다."
-  ]
+  "warnings": []
  }
 }
