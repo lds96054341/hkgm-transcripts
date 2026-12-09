@@ -1290,11 +1290,15 @@
  },
  "YCqYGCPC2wc": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "pending": "live",
-  "title": "[김현석의 월나우-12월10일] 점도표는 슈퍼 매파...워시 이 말에 상승 전환 | '자사주 매입' 마이크론 폭등 2026-12-10 07:20",
-  "uploaded_epoch": 1796851280
+  "chars": 13260,
+  "coverage": 0.97,
+  "duration_sec": 1878,
+  "lang": "whisper-small",
+  "live_record": true,
+  "ok": true,
+  "source": "audio",
+  "title": "[김현석의 월나우-12월10일] 점도표는 슈퍼 매파...워시 이 말에 상승 전환 | '자사주 매입' 마이크론 폭등 2026-12-10 07:13",
+  "uploaded_epoch": 1796854357
  },
  "YhxppNV2IQc": {
   "channel": "hkgm",
