@@ -598,10 +598,13 @@
  },
  "ETJ1wgrC3Cs": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 5655,
+  "duration_sec": 752,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월10일] 훨씬 더 매파로 바뀐 Fed...마이크론이 받친 증시",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796852404
  },
  "EZzzP6E2B2U": {
   "channel": "hkwowtv",
@@ -848,10 +851,13 @@
  },
  "MafpL4I4qks": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 24328,
+  "duration_sec": 3278,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/10 #당잠사] FOMC 기준금리 25bp 인상ㅣ美 하원, 셧다운 방지 임시예산안 통과ㅣ구글 보고서에 비트코인 5만 달러 회복ㅣ#엔비디아 #비트코인 #마이크로소프트",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796851631
  },
  "MvwuqXhhCEw": {
   "channel": "hkgm",
@@ -1286,8 +1292,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월10일] 점도표는 슈퍼 매파...워시 이 말에 상승 전환 | '자사주 매입' 마이크론 폭등",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월10일] 점도표는 슈퍼 매파...워시 이 말에 상승 전환 | '자사주 매입' 마이크론 폭등 2026-12-10 07:20",
+  "uploaded_epoch": 1796851280
  },
  "YhxppNV2IQc": {
   "channel": "hkgm",
@@ -1489,10 +1496,13 @@
  },
  "e1rELReAES8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 58171,
+  "duration_sec": 5565,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[12월 FOMC 생중계] 워시 의장 기자회견 집중분석 | 해설 김현석·박신영 뉴욕특파원",
-  "uploaded_epoch": 1796828820
+  "uploaded_epoch": 1796847612
  },
  "fJdltiz4R_4": {
   "channel": "hkgm",
