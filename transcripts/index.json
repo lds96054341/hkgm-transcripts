@@ -1945,10 +1945,13 @@
  },
  "qkNa20I5tUk": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Brief - Dec 9] The AI investment shock hidden by the S&P 500... \"Te...",
-  "uploaded_epoch": 0
+  "chars": 14594,
+  "duration_sec": 1912,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월9일] S&P500에 가려진 AI 투자 충격...“테슬라 주가 26% 더 떨어질 수도”",
+  "uploaded_epoch": 1796828093
  },
  "sQq-MJkDE1E": {
   "channel": "hkgm",
