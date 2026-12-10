@@ -484,6 +484,18 @@
   "ok": false,
   "title": "\"Hike\" said three times by Powell, and Wall Street ready to be fooled again | Wall Street Briefing"
  },
+ "C3dmWiBi0po": {
+  "channel": "hkgm",
+  "chars": 15613,
+  "coverage": 0.98,
+  "duration_sec": 2085,
+  "lang": "whisper-small",
+  "live_record": true,
+  "ok": true,
+  "source": "audio",
+  "title": "[김현석의 월나우-12월11일] FOMC 휴유증→3% 폭락...불안한 CPI, 1월도 인상? | 시스코처럼 떨어지는 엔비디아 2026-12-11 07:09",
+  "uploaded_epoch": 1796940506
+ },
  "CCVHyPD0TRw": {
   "channel": "hkwowtv",
   "chars": 21394,
