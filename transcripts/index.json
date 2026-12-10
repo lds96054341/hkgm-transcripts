@@ -725,10 +725,13 @@
  },
  "HUjlzrUM7OA": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Closing Bell Brief - Dec 11] AI Funding Crunch & Rate Hike Fears... Wall Stree...",
-  "uploaded_epoch": 0
+  "chars": 6978,
+  "duration_sec": 905,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 클로징벨 요것만-12월11일] AI 자금난·추가 금리 인상 공포...월가 “일단 팔고 보자”",
+  "uploaded_epoch": 1796938978
  },
  "Hx2C-QlXSxc": {
   "channel": "hkwowtv",
@@ -1083,10 +1086,13 @@
  },
  "RqCXUpZJNQA": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 24395,
+  "duration_sec": 3248,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/11 #당잠사]엔스케일, 데이터센터 공사 중단…AI 인프라 자금 조달 우려 확산ㅣ美 11월 CPI 전년비3.7%↑ㅣ머스크“AI 부채 위기”ㅣ#엔비디아 #브로드컴 #엔스케일",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796938043
  },
  "S60jbNrpquY": {
   "channel": "hkgm",
@@ -1514,10 +1520,13 @@
  },
  "e9WPkIbv4NY": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 506,
+  "duration_sec": 65,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "12월 11일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1796943292
  },
  "fJdltiz4R_4": {
   "channel": "hkgm",
@@ -1955,6 +1964,16 @@
   "source": "caption",
   "title": "[박신영의 개장전 요것만-11월11일] 엔비디아 리스크에 코어위브가 구원투수 등장?...앤트로픽 IPO 불안은 지속",
   "uploaded_epoch": 1794409067
+ },
+ "qKvX-q7cp2o": {
+  "channel": "hkwowtv",
+  "chars": 845,
+  "duration_sec": 102,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 11일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
+  "uploaded_epoch": 1796944277
  },
  "qMIF3dfOBCo": {
   "channel": "hkgm",
