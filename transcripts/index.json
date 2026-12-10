@@ -837,10 +837,13 @@
  },
  "K_7SVKhIfdQ": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Can AWS Survive the Era of Agents? | Kim In-yeop's Silicon Valley Now",
-  "uploaded_epoch": 0
+  "chars": 11139,
+  "duration_sec": 1120,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "에이전트 시대에도 AWS는 살아남을 수 있을까ㅣ김인엽의 실리콘밸리나우",
+  "uploaded_epoch": 1796893238
  },
  "KzpzJxIEiR0": {
   "channel": "hkwowtv",
