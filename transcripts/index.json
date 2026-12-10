@@ -448,6 +448,13 @@
   "title": "[플러스 라이브] 뉴욕 증시 하루 23시간 거래...내년이 더 걱정인 Fed 긴축",
   "uploaded_epoch": 1796596343
  },
+ "AgcKoGkh1z4": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[Park Shin-young's Pre-Market Briefing - Dec 10] Markets Plummet on Interest Rates and Neo-Cloud ...",
+  "uploaded_epoch": 0
+ },
  "BPGjr86Tmew": {
   "channel": "hkgm",
   "chars": 15480,
@@ -1073,16 +1080,6 @@
   "source": "audio",
   "title": "[김현석의 월나우-12월9일] 조용했던 FOMC 전날...매파적 인상→2018년 악몽, 비둘기파 인상→산타 랠리? 2026-12-09 07:12",
   "uploaded_epoch": 1796767875
- },
- "SG8_HAeT4PU": {
-  "channel": "hkgm",
-  "chars": 18497,
-  "duration_sec": 2437,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 개장전요것만-10월26일] “네오클라우드 200곳 몰락”...머스크 저주에도 코어위브 상승, “기업 AI 최종승자는 MS”",
-  "uploaded_epoch": 1793023418
  },
  "SVsDKut3DtE": {
   "channel": "hkgm",
@@ -1939,8 +1936,7 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "pending": "upcoming",
-  "title": "[김현석의 브레이킹 뉴스] 12월 소비자물가지수(CPI) 발표! 12월 10일 오후 10시 30분 L.I.V.E",
+  "title": "[Kim Hyun-seok's Breaking News] November Core CPI Narrowly Avoids 0.3%",
   "uploaded_epoch": 1796856540
  },
  "pqQxTi1oghQ": {
