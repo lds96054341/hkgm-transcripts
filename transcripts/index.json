@@ -450,10 +450,13 @@
  },
  "AgcKoGkh1z4": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Briefing - Dec 10] Markets Plummet on Interest Rates and Neo-Cloud ...",
-  "uploaded_epoch": 0
+  "chars": 14725,
+  "duration_sec": 1939,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월10일] 금리와 네오클라우드에 증시 급락...브로드컴에 기대 거는 월가",
+  "uploaded_epoch": 1796914570
  },
  "BPGjr86Tmew": {
   "channel": "hkgm",
@@ -1934,10 +1937,13 @@
  },
  "peJrjam6Lac": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Kim Hyun-seok's Breaking News] November Core CPI Narrowly Avoids 0.3%",
-  "uploaded_epoch": 1796856540
+  "chars": 5394,
+  "duration_sec": 822,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[김현석의 브레이킹 뉴스] 가까스로 0.3% 피한 11월 근원 CPI",
+  "uploaded_epoch": 1796910044
  },
  "pqQxTi1oghQ": {
   "channel": "hkgm",
