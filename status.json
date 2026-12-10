@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-10T09:58:47+00:00",
- "last_run_kst": "2026-12-10 18:58:47 KST",
+ "last_run_utc": "2026-12-10T10:18:28+00:00",
+ "last_run_kst": "2026-12-10 19:18:28 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -47,10 +47,7 @@
   {
    "id": "K_7SVKhIfdQ",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 11139
+   "state": "cached"
   },
   {
    "id": "peJrjam6Lac",
@@ -146,13 +143,13 @@
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.9 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.9 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
   "bot_blocked": 0,
   "caption_bot_blocked": 0,
   "audio_disabled": false,
-  "fetched": 1,
-  "by_caption": 1,
+  "fetched": 0,
+  "by_caption": 0,
   "failed": 0,
   "live_pending": 1,
   "live_record": "ok",
