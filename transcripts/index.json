@@ -1804,10 +1804,13 @@
  },
  "lug0IXfun1M": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Brief - Dec 11] Oil Prices Calm AI Sell-off... Nvidia and Micron At...",
-  "uploaded_epoch": 0
+  "chars": 12111,
+  "duration_sec": 1559,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월11일] 유가가 진정시킨 AI 매도세...엔비디아 마이크론 반등시도",
+  "uploaded_epoch": 1797000572
  },
  "lzAxjPb1Wsk": {
   "channel": "hkwowtv",
