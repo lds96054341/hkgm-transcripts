@@ -1206,11 +1206,15 @@
  },
  "WGB4ckJtUZQ": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "pending": "live",
-  "title": "[김현석의 월나우-12월12일] 유가 폭락, 나스닥 1% 반등 | 네오클라우드는 급락 지속 | 월가 \"두 번 인상, 침체는 없다\" 2026-12-12 07:18",
-  "uploaded_epoch": 1797025051
+  "chars": 15191,
+  "coverage": 0.98,
+  "duration_sec": 2133,
+  "lang": "whisper-small",
+  "live_record": true,
+  "ok": true,
+  "source": "audio",
+  "title": "[김현석의 월나우-12월12일] 유가 폭락, 나스닥 1% 반등 | 네오클라우드는 급락 지속 | 월가 \"두 번 인상, 침체는 없다\" 2026-12-12 07:16",
+  "uploaded_epoch": 1797027299
  },
  "XMhf4Y-qmWs": {
   "channel": "hkgm",
