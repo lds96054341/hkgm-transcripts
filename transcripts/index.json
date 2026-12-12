@@ -78,10 +78,13 @@
  },
  "0FWNMi0x8Tw": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Americans' Annual Credit Card Spending is Six Times Korea's GDP... The 'Payment Tollgate' That Sm...",
-  "uploaded_epoch": 0
+  "chars": 5173,
+  "duration_sec": 649,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "'미국인 1년에 긁는 카드값, 한국 GDP 6배…빚내서 쓸수록 웃는 '결제 톨게이트' 비자 | 바이아메리카 in 뉴욕",
+  "uploaded_epoch": 1797033608
  },
  "0UOXe-dTrbk": {
   "channel": "hkgm",
@@ -1586,10 +1589,13 @@
  },
  "i1aa5Al9oxA": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "96 01",
-  "uploaded_epoch": 0
+  "chars": 12976,
+  "duration_sec": 1434,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "본격화 되는 Fed 의장의 매파 본능 | '올해의 인물' 아모데이가 시사하는 것은 | 월가백브리핑",
+  "uploaded_epoch": 1797044429
  },
  "i1pUe8llLvA": {
   "channel": "hkwowtv",
