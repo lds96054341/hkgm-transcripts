@@ -76,6 +76,13 @@
   "ok": false,
   "title": "[Kim Hyun-seok's Breaking News] July PCE Inflation Report! August 26, 9:30 PM L.I.V.E"
  },
+ "0FWNMi0x8Tw": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "Americans' Annual Credit Card Spending is Six Times Korea's GDP... The 'Payment Tollgate' That Sm...",
+  "uploaded_epoch": 0
+ },
  "0UOXe-dTrbk": {
   "channel": "hkgm",
   "chars": 15163,
@@ -163,16 +170,6 @@
   "source": "caption",
   "title": "[플러스 라이브]'오마하의 현인' 워렛 버핏 별세...60년간 누적수익률 610만%",
   "uploaded_epoch": 1796176172
- },
- "4mWUvhuDzIk": {
-  "channel": "hkgm",
-  "chars": 7732,
-  "duration_sec": 945,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "앤트로픽과 구글의 AI 뒤에 숨은 강자, 브로드컴을 알아봤습니다 | 박신영의 월가아나토미",
-  "uploaded_epoch": 1793149236
  },
  "4yb-QgodD30": {
   "channel": "hkwowtv",
@@ -1587,6 +1584,13 @@
   "title": "기술주 없는 강세장은 가능할까ㅣ김현석의 월나우 위클리Q",
   "uploaded_epoch": 1795990861
  },
+ "i1aa5Al9oxA": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "96 01",
+  "uploaded_epoch": 0
+ },
  "i1pUe8llLvA": {
   "channel": "hkwowtv",
   "chars": 26063,
@@ -2285,16 +2289,6 @@
   "source": "caption",
   "title": "AI 발전이 사이버 보안에 어떤 영향을 미치는지 알아봤습니다 | 박신영의 월가아나토미",
   "uploaded_epoch": 1796173220
- },
- "zJpiWkFXTyA": {
-  "channel": "hkwowtv",
-  "chars": 894,
-  "duration_sec": 111,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "10월 28일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
-  "uploaded_epoch": 1793149157
  },
  "zLpPF6SwFhs": {
   "channel": "hkgm",
