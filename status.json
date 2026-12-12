@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-12T05:59:19+00:00",
- "last_run_kst": "2026-12-12 14:59:19 KST",
+ "last_run_utc": "2026-12-12T11:27:06+00:00",
+ "last_run_kst": "2026-12-12 20:27:06 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -25,20 +25,20 @@
    "state": "cached"
   },
   {
+   "id": "fJ3ZHajGiBI",
+   "channel": "hkgm",
+   "state": "no_subtitle",
+   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] ERROR: [youtube] fJ3ZHajGiBI: Video unavailable. This content isn’t available. | [audio/tv] ERROR: [youtube] fJ3ZHajGiBI: Video unavailable. This content isn’t available. | [audio/web_safari] ERROR: [youtube] fJ3ZHajGiBI: Video unavailable. This content isn’t available. | [audio/mweb] ERROR: [youtube] fJ3ZHajGiBI: Video unavailable. This content isn’t available."
+  },
+  {
    "id": "i1aa5Al9oxA",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 12976
+   "state": "cached"
   },
   {
    "id": "0FWNMi0x8Tw",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 5173
+   "state": "cached"
   },
   {
    "id": "A2V390D2gx4",
@@ -99,14 +99,9 @@
    "id": "zLpPF6SwFhs",
    "channel": "hkgm",
    "state": "cached"
-  },
-  {
-   "id": "0UOXe-dTrbk",
-   "channel": "hkgm",
-   "state": "cached"
   }
  ],
- "whisper_used": 0,
+ "whisper_used": 1,
  "health": {
   "cookie": {
    "status": "ok",
@@ -124,21 +119,23 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 371.8,
+   "days_left": 371.6,
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.9 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.9 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
   "bot_blocked": 0,
   "caption_bot_blocked": 0,
   "audio_disabled": false,
-  "fetched": 2,
-  "by_caption": 2,
-  "failed": 0,
+  "fetched": 0,
+  "by_caption": 0,
+  "failed": 1,
   "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
-  "warnings": []
+  "warnings": [
+   "이번 회차 신규 수집 0건(실패 1건) — 리포트는 기사 기반으로 작성해야 합니다."
+  ]
  }
 }
