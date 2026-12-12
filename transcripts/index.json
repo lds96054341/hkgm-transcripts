@@ -1510,9 +1510,12 @@
  },
  "fJ3ZHajGiBI": {
   "channel": "hkgm",
+  "chars": 11218,
   "duration_sec": 1247,
-  "ok": false,
-  "title": "96 02",
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "내년 AI 투자 블랙스완은 '이거'라는데 | 월가백브리핑",
   "uploaded_epoch": 1797073206
  },
  "fJdltiz4R_4": {
