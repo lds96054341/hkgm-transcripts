@@ -1282,10 +1282,13 @@
  },
  "YzbpbX-u9Wc": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The Fed and AI Shake Confidence in the U.S. Stock Market",
-  "uploaded_epoch": 0
+  "chars": 532,
+  "duration_sec": 54,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "연준과 AI가 흔든 미국 증시의 믿음",
+  "uploaded_epoch": 1797163235
  },
  "ZxvahVitN1c": {
   "channel": "hkgm",
