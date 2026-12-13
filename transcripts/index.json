@@ -154,6 +154,13 @@
   "title": "[🔴11/05 #당잠사] 美 덮친 ‘블루쓰나미’…상하원 압승 | 뉴욕증시 상승…빅테크 강세 속 반도체는 하락 | 종전 기대에 유가 급락 | #엔비디아 #테슬라 #알파벳",
   "uploaded_epoch": 1793827870
  },
+ "2ULLkZTpf6Q": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[플러스 라이브]오라클·마이크론에 달린 산타랠리...MS 365, 또 서비스 장애",
+  "uploaded_epoch": 0
+ },
  "2r-6jJ3FK5k": {
   "channel": "hkgm",
   "chars": 8094,
@@ -753,18 +760,6 @@
   "title": "젠슨 황 청문회, 엔비디아 괜찮을까",
   "uploaded_epoch": 1796254212
  },
- "J-J5zsGk8FI": {
-  "channel": "hkgm",
-  "chars": 16523,
-  "coverage": 0.98,
-  "duration_sec": 2409,
-  "lang": "whisper-small",
-  "live_record": true,
-  "ok": true,
-  "source": "audio",
-  "title": "[김현석의 월나우-10월30일] 알파벳 13% 추락...아마존, 인텔도 '어닝 쇼크' | 안전자산 선호→금리 급락 2026-10-29 21:41",
-  "uploaded_epoch": 1793310093
- },
  "JLpZ0qjtmhg": {
   "channel": "hkwowtv",
   "chars": 936,
@@ -794,16 +789,6 @@
   "source": "caption",
   "title": "[박신영의 개장전 요것만-11월23일] 젠슨 황, 이사회 만장일치 복귀...엔비디아 주가 폭등",
   "uploaded_epoch": 1795445031
- },
- "JnAMGLw_JkQ": {
-  "channel": "hkwowtv",
-  "chars": 17405,
-  "duration_sec": 2542,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[🔴10/30 #당잠사] 아마존·인텔·샌디스크 실적발표뜨거운 PCE·GDP·고용…인플레 압박ㅣECB 금리 동결ㅣ엔비디아 정보수집 中스파이 논란ㅣ#엔비디아 #아마존 #알파벳",
-  "uploaded_epoch": 1793308465
  },
  "KO9Nzb0OsWg": {
   "channel": "hkwowtv",
@@ -1185,6 +1170,13 @@
   "source": "audio",
   "title": "[김현석의 월나우-12월12일] 유가 폭락, 나스닥 1% 반등 | 네오클라우드는 급락 지속 | 월가 \"두 번 인상, 침체는 없다\" 2026-12-12 07:16",
   "uploaded_epoch": 1797027299
+ },
+ "WzXmDuKrlfs": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "How Much Longer Will the Semiconductor Downturn Last? | Kim Hyun-seok's Wall Now Weekly Q",
+  "uploaded_epoch": 0
  },
  "XMhf4Y-qmWs": {
   "channel": "hkgm",
@@ -1946,6 +1938,13 @@
   "source": "audio",
   "title": "[박신영의 클로징벨 요것만-11월3일] 나스닥 1% 급락 | 오라클·마벨·루멘텀 동반 폭락 | 전통 산업주로 순환매 2026-11-02 21:32",
   "uploaded_epoch": 1793655107
+ },
+ "qP1Sh3WOEg0": {
+  "channel": "hkwowtv",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[🔴12/14 #WhileYouWereSleeping] Nasdaq and Philadelphia Semiconductor Rise Amidst Rebound Buying i...",
+  "uploaded_epoch": 0
  },
  "qfncnFm68UY": {
   "channel": "hkgm",
