@@ -156,10 +156,13 @@
  },
  "2ULLkZTpf6Q": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 7417,
+  "duration_sec": 1000,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[플러스 라이브]오라클·마이크론에 달린 산타랠리...MS 365, 또 서비스 장애",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797201314
  },
  "2r-6jJ3FK5k": {
   "channel": "hkgm",
@@ -1173,10 +1176,13 @@
  },
  "WzXmDuKrlfs": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "How Much Longer Will the Semiconductor Downturn Last? | Kim Hyun-seok's Wall Now Weekly Q",
-  "uploaded_epoch": 0
+  "chars": 4368,
+  "duration_sec": 499,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "반도체 하락장, 얼마나 더 갈까 | 김현석의 월나우 위클리Q",
+  "uploaded_epoch": 1797199218
  },
  "XMhf4Y-qmWs": {
   "channel": "hkgm",
@@ -1941,10 +1947,13 @@
  },
  "qP1Sh3WOEg0": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[🔴12/14 #WhileYouWereSleeping] Nasdaq and Philadelphia Semiconductor Rise Amidst Rebound Buying i...",
-  "uploaded_epoch": 0
+  "chars": 22640,
+  "duration_sec": 3038,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[🔴12/14 #당잠사] 기술주 반발 매수 속 나스닥·필라델피아반도체 상승ㅣ트럼프, 임시예산안 서명ㅣ네오클라우드 이틀째 하락ㅣ국제유가, 4개월래 최저ㅣ#엔비디아 #구글 #앤트로픽",
+  "uploaded_epoch": 1797196989
  },
  "qfncnFm68UY": {
   "channel": "hkgm",
