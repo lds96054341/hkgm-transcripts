@@ -602,8 +602,9 @@
   "channel": "hkwowtv",
   "duration_sec": 0,
   "ok": false,
-  "title": "[🔴12/15 #당잠사] G20 정상회의 개막ㅣ앤트로픽, 보호예수 해제 앞두고 낙관론 확산ㅣ구글, 제미나이 AI 에이전트 공개ㅣ#알파벳 #앤트로픽 #비트코인",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[🔴12/15 #당잠사] G20 정상회의 개막ㅣ앤트로픽, 보호예수 해제 앞두고 낙관론 확산ㅣ구글, 제미나이 AI 에이전트 공개ㅣ#알파벳 #앤트로픽 #비트코인 2026-12-15 05:46",
+  "uploaded_epoch": 1797279533
  },
  "EZzzP6E2B2U": {
   "channel": "hkwowtv",
@@ -1355,10 +1356,13 @@
  },
  "al8dSL81mfs": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-market Briefing - Dec. 14] \"Need a Bigger Sell-off for a Real Rebound\"... ...",
-  "uploaded_epoch": 0
+  "chars": 15995,
+  "duration_sec": 2112,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월14일] \"진정한 반등 위해 더 큰 투매 필요\"...15일 앤트로픽 보호예수 해제",
+  "uploaded_epoch": 1797260368
  },
  "bDSMjDR_F9Y": {
   "channel": "hkgm",
