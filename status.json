@@ -1,10 +1,10 @@
 {
- "last_run_utc": "2026-12-13T23:15:15+00:00",
- "last_run_kst": "2026-12-14 08:15:15 KST",
+ "last_run_utc": "2026-12-14T03:48:32+00:00",
+ "last_run_kst": "2026-12-14 12:48:32 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
-   "listed": 3,
+   "listed": 6,
    "list_error": ""
   },
   "hkgm": {
@@ -15,12 +15,27 @@
  },
  "results": [
   {
+   "id": "MCWmrR7IvP4",
+   "channel": "hkwowtv",
+   "state": "no_subtitle",
+   "error": "b_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] MCWmrR7IvP4: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] MCWmrR7IvP4: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] MCWmrR7IvP4: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] MCWmrR7IvP4: Sign in to confirm you’re not a bot. This helps protect o"
+  },
+  {
+   "id": "WyP8jj_-PDg",
+   "channel": "hkwowtv",
+   "state": "no_subtitle",
+   "error": "b_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] WyP8jj_-PDg: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] WyP8jj_-PDg: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] WyP8jj_-PDg: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] WyP8jj_-PDg: Sign in to confirm you’re not a bot. This helps protect o"
+  },
+  {
+   "id": "0OYJg_xwZ4w",
+   "channel": "hkwowtv",
+   "state": "no_subtitle",
+   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || 봇 차단 2회로 이번 회차 받아쓰기 중단"
+  },
+  {
    "id": "qP1Sh3WOEg0",
    "channel": "hkwowtv",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 22640
+   "state": "cached"
   },
   {
    "id": "qKvX-q7cp2o",
@@ -35,18 +50,12 @@
   {
    "id": "2ULLkZTpf6Q",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 7417
+   "state": "cached"
   },
   {
    "id": "WzXmDuKrlfs",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 4368
+   "state": "cached"
   },
   {
    "id": "YzbpbX-u9Wc",
@@ -114,7 +123,7 @@
    "state": "cached"
   }
  ],
- "whisper_used": 0,
+ "whisper_used": 2,
  "health": {
   "cookie": {
    "status": "ok",
@@ -132,21 +141,24 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 370.1,
+   "days_left": 369.9,
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.9 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.9 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
-  "bot_blocked": 0,
+  "bot_blocked": 2,
   "caption_bot_blocked": 0,
-  "audio_disabled": false,
-  "fetched": 3,
-  "by_caption": 3,
-  "failed": 0,
+  "audio_disabled": true,
+  "fetched": 0,
+  "by_caption": 0,
+  "failed": 3,
   "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
-  "warnings": []
+  "warnings": [
+   "YouTube 봇 차단 2회 — GitHub Actions의 데이터센터 IP는 차단 대상입니다. 자막 경로로만 수집됩니다.",
+   "이번 회차 신규 수집 0건(실패 3건) — 리포트는 기사 기반으로 작성해야 합니다."
+  ]
  }
 }
