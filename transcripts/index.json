@@ -612,10 +612,13 @@
  },
  "EYTxHnRKGI8": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 25043,
+  "duration_sec": 3294,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/15 #당잠사] G20 정상회의 개막ㅣ앤트로픽, 보호예수 해제 앞두고 낙관론 확산ㅣ구글, 제미나이 AI 에이전트 공개ㅣ#알파벳 #앤트로픽 #비트코인",
-  "uploaded_epoch": 1797279533
+  "uploaded_epoch": 1797283643
  },
  "EZzzP6E2B2U": {
   "channel": "hkwowtv",
@@ -1257,10 +1260,13 @@
  },
  "XiRKUg5-mgU": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Closing Bell Briefing - Dec 15] Relieved by Oracle's earnings, but \"market cor...",
-  "uploaded_epoch": 0
+  "chars": 5299,
+  "duration_sec": 725,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 클로징벨 요것만-12월15일] 오라클 실적엔 일단 안심...\"증시 조정 아직 안끝나\"",
+  "uploaded_epoch": 1797284586
  },
  "Xr-xw6KaThk": {
   "channel": "hkgm",
@@ -2073,10 +2079,13 @@
  },
  "uOowE88GnOU": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 15 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 410,
+  "duration_sec": 51,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 15일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1797289584
  },
  "uXrhKxVBlwM": {
   "channel": "hkwowtv",
