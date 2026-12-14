@@ -568,16 +568,6 @@
   "title": "12월 08일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
   "uploaded_epoch": 1796685351
  },
- "EGj5M7AbN_Y": {
-  "channel": "hkgm",
-  "chars": 12725,
-  "duration_sec": 1700,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 개장전요것만-10월30일] 다가오는 앤트로픽 IPO...AI주 사려고 AI주 판다?",
-  "uploaded_epoch": 1793368252
- },
  "ERcTmUjF8m8": {
   "channel": "hkwowtv",
   "chars": 24802,
@@ -607,6 +597,13 @@
   "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월10일] 훨씬 더 매파로 바뀐 Fed...마이크론이 받친 증시",
   "uploaded_epoch": 1796852404
+ },
+ "EYTxHnRKGI8": {
+  "channel": "hkwowtv",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[🔴12/15 #당잠사] G20 정상회의 개막ㅣ앤트로픽, 보호예수 해제 앞두고 낙관론 확산ㅣ구글, 제미나이 AI 에이전트 공개ㅣ#알파벳 #앤트로픽 #비트코인",
+  "uploaded_epoch": 0
  },
  "EZzzP6E2B2U": {
   "channel": "hkwowtv",
@@ -1355,6 +1352,13 @@
  "aig2WN5150s": {
   "ok": false,
   "title": "[박신영의 개장전요것만-9월1일] 글로벌 국채금리, 금융위기 후 최고치..반도체, 유탄맞고 9월 조정 시작﻿? | 엔비디아 스페이스X의 1등 수혜주"
+ },
+ "al8dSL81mfs": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[Park Shin-young's Pre-market Briefing - Dec. 14] \"Need a Bigger Sell-off for a Real Rebound\"... ...",
+  "uploaded_epoch": 0
  },
  "bDSMjDR_F9Y": {
   "channel": "hkgm",
