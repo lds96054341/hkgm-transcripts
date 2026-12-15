@@ -2183,10 +2183,13 @@
  },
  "wyKAHOHzLJ8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 15159,
+  "duration_sec": 2065,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월15일] 테슬라의 새로운 성장 동력...스페이스X의 주가 반등 분수령은?",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797346660
  },
  "x-2Vpsnl134": {
   "channel": "hkgm",
