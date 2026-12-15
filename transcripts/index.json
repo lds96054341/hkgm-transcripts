@@ -1042,16 +1042,6 @@
   "title": "[박신영의 개장전 요것만-11월24일] 뉴욕증시, 걱정의 벽 타고 오를까 vs 희망의 비탈길로 내려올까",
   "uploaded_epoch": 1795532432
  },
- "Rckv2rouQH8": {
-  "channel": "hkgm",
-  "chars": 4279,
-  "duration_sec": 493,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "중간선거 뒤 이란 때린다 vs 안 때린다 | 월가백브리핑",
-  "uploaded_epoch": 1793446221
- },
  "RqCXUpZJNQA": {
   "channel": "hkwowtv",
   "chars": 24395,
@@ -2191,15 +2181,12 @@
   "title": "[박신영의 클로징벨 요것만-11월13일] 젠슨 황 사임 충격에도 힘 실리는 저가 매수세",
   "uploaded_epoch": 1794520835
  },
- "wk8hRM6kxZE": {
+ "wyKAHOHzLJ8": {
   "channel": "hkgm",
-  "chars": 11406,
-  "duration_sec": 1503,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "다가온 미국 중간선거...데이터센터 규제 현실화? | 직격인터뷰",
-  "uploaded_epoch": 1793442606
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[박신영의 개장전 요것만-12월15일] 테슬라의 새로운 성장 동력...스페이스X의 주가 반등 분수령은?",
+  "uploaded_epoch": 0
  },
  "x-2Vpsnl134": {
   "channel": "hkgm",
