@@ -486,10 +486,13 @@
  },
  "BRitGYH3tz4": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 861,
+  "duration_sec": 109,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "12월 16일 이슈인사이드✨ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797375591
  },
  "BtTgsh0Hl0E": {
   "channel": "hkgm",
@@ -1237,10 +1240,13 @@
  },
  "WhT0jkbgra4": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 572,
+  "duration_sec": 75,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "12월 16일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797376159
  },
  "WyP8jj_-PDg": {
   "channel": "hkwowtv",
