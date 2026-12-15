@@ -186,10 +186,13 @@
  },
  "315gJks9H6E": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 24079,
+  "duration_sec": 3286,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/16 #당잠사] 다우, 올해 상승분 모두 반납 | 유가 내려도 안 떨어진 근원 PPI 충격 | 트럼프 “AI 안전장치 중국과 논의” | #엔비디아 #테슬라 #마이크론",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797370015
  },
  "3QiDd9Q6j4Y": {
   "channel": "hkgm",
@@ -217,8 +220,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월16일] 오라클 10% 폭등에도 나스닥, 다우 올해 손실(-) 전환...월가 \"반등 더 믿지마\"",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월16일] 오라클 10% 폭등에도 나스닥, 다우 올해 손실(-) 전환...월가 \"반등 더 믿지마\" 2026-12-16 07:19",
+  "uploaded_epoch": 1797370147
  },
  "4yb-QgodD30": {
   "channel": "hkwowtv",
@@ -2073,10 +2077,13 @@
  },
  "tuUdyHOXQtI": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 4590,
+  "duration_sec": 662,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월16일] 다우·나스닥 올해 상승분 모두 반납...오라클·앤트로픽은 생존",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797370916
  },
  "u0xTLytQbGw": {
   "channel": "hkwowtv",
