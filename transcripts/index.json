@@ -414,10 +414,13 @@
  },
  "9hAJyhtQr7U": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 8696,
+  "duration_sec": 1103,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "미국의 대중국 GPU 수출제한이 메모리 칩에 어떤 영향을 미칠지 짚어봤습니다 | 월가아나토미",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797382825
  },
  "A2V390D2gx4": {
   "channel": "hkgm",
