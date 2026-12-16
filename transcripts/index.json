@@ -1046,10 +1046,13 @@
  },
  "QG4tk8mlwfs": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 16 Global Market Brief in 1 Minute✅ #WhileYouWereSleeping #GoodMorningHankyungGlobalMark...",
-  "uploaded_epoch": 0
+  "chars": 851,
+  "duration_sec": 93,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 16일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
+  "uploaded_epoch": 1797376959
  },
  "QMTCzmQ8kbY": {
   "channel": "hkgm",
