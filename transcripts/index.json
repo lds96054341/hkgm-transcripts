@@ -1248,6 +1248,14 @@
   "title": "12월 02일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
   "uploaded_epoch": 1796166786
  },
+ "V6o_XoHLGjY": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "pending": "upcoming",
+  "title": "[김현석의 월나우-12월17일] 반등 주인공, 또 마이클 버리...그런데 '베어마켓 랠리'? | 마이크론 실적, 산타 살릴까",
+  "uploaded_epoch": 1797457015
+ },
  "V8DVUIdPWAM": {
   "ok": false,
   "title": "[김현석의 월스트리트나우-8월29일] 워시, 9월 인상 시사? 증시 하락한 이유..\"Fed와 싸우지 마라\""
@@ -1359,16 +1367,6 @@
   "source": "caption",
   "title": "[박신영의 클로징벨 요것만-11월6일] 뉴욕증시 대폭락...나스닥 5.5%, S&P 4.3% 급락 | AI 투자 버블의 청구서",
   "uploaded_epoch": 1793915181
- },
- "Y6EgLH6uagc": {
-  "channel": "hkgm",
-  "chars": 4029,
-  "duration_sec": 459,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "애플의 실적발표가 과거와 다른 점ㅣ김현석의 월나우 위클리Q",
-  "uploaded_epoch": 1793570435
  },
  "YCqYGCPC2wc": {
   "channel": "hkgm",
@@ -1499,16 +1497,6 @@
   "source": "caption",
   "title": "11월 13일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
   "uploaded_epoch": 1794522421
- },
- "bIAXjjkKGR4": {
-  "channel": "hkwowtv",
-  "chars": 19253,
-  "duration_sec": 2779,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[🔴11/02 #당잠사] 뉴욕증시 하락…기술주 매도 확대 | 바이낸스 해킹…美 FBI “배후에 北” | 필·반 급락…애플 시총 1위 탈환 | #엔비디아 #애플 #비트코인",
-  "uploaded_epoch": 1793569842
  },
  "bc2-Rv4KpQ8": {
   "channel": "hkgm",
@@ -1908,8 +1896,7 @@
   "channel": "hkwowtv",
   "duration_sec": 0,
   "ok": false,
-  "pending": "live",
-  "title": "[🔴12/17 #당잠사] 마이크론·애플, 메모리 반도체 협력…필·반 급등ㅣ삼성전자, 미 투자 확대…공장 증설ㅣ구글, 사이버보안 특화 AI 공개ㅣ#엔비디아 #마이크론 #구글 2026-12-17 06:10",
+  "title": "[🔴12/17 #당잠사] 마이크론·애플, 메모리 반도체 협력…필·반 급등ㅣ삼성전자, 미 투자 확대…공장 증설ㅣ구글, 사이버보안 특화 AI 공개ㅣ#엔비디아 #마이크론 #구글",
   "uploaded_epoch": 1797452218
  },
  "lug0IXfun1M": {
@@ -2230,6 +2217,13 @@
   "source": "caption",
   "title": "[플러스 라이브] 엔비디아 \"젠슨 황 복귀 없다\"...\"네오클라우드 지원 신중\"",
   "uploaded_epoch": 1794957017
+ },
+ "voCmYUvu1Rk": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[박신영의 클로징벨 요것만-12월17일] 트럼프 풋이 살린 증시...마이크론 실적이 다음 시험대",
+  "uploaded_epoch": 0
  },
  "vt8us98Mpls": {
   "channel": "hkgm",
