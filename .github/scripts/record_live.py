@@ -18,7 +18,7 @@
   CAPTION_WAIT_MIN            ★23 녹음이 실패했을 때 유튜브 자막을 기다리는 시간(분, 기본 60)
   RETRY_ATTEMPT               ★25 몇 번째 러너인지(첫 실행 1). 녹음이 실패하면 다음 러너로 넘긴다.
   GH_TOKEN, GH_REPO           ★25 다음 러너를 띄울 때 쓴다(gh workflow run)
-결과는 _out/result.txt 에 한 줄로 남긴다(recorded / caption / no_live / failed: …).
+결과는 _out/result.txt 에 한 줄로 남긴다(recorded / caption / no_live / skipped / failed: …).
 
 ★23 녹음 실패 시 자막 대체
   녹음을 못 했거나(라이브를 놓침·녹음 오류·포함률 부족·받아쓰기 빈 결과) 하면, 방송이 끝난 직후
@@ -56,6 +56,13 @@
 ★27 서머타임 자동 인식 (2026-11-05)
   마감·자막 대체 마감을 고정하지 않고 market_clock.py 가 뉴욕 서머타임 여부로 계산한다
   (EDT: 08:00·08:30, EST: 09:00·09:30 KST). 3월 서머타임 시작·11월 해제 때 손댈 필요가 없다.
+
+★32 마감 뒤 늦게 뜬 예약 실행은 건너뜀 (2026-12-17)
+  12/15~16 에 GitHub 예약 실행이 저녁·밤에 뒤늦게 떠서, 라이브 찾기 마감(EST 09:00 / EDT 08:00 KST,
+  CLOCK['deadline'])을 지난 채 한 번 조회하고 '월나우 확인 불가' failed 로 끝나 실패 메일이 갔다.
+  이제 실행 시작 시각이 이미 마감을 지났으면 YouTube 를 조회하지 않고 _out/result.txt 에 skipped 를
+  남긴 뒤 정상 종료한다(워크플로의 실패 조건 grep '^failed' 에 걸리지 않는다).
+  VIDEO_ID 를 지정한 수동 실행과 정상 시간대 실행, 실제 녹음 실패(★25)는 그대로 다룬다.
 """
 import glob
 import json
@@ -497,7 +504,33 @@ def fallback(vid, title, rts, why):
     result(f"caption: {vid} {len(body)}자 (녹음 실패 → 자막 대체: {why[:80]})")
 
 
+def deadline_if_passed():
+    """★32 라이브 찾기 마감을 이미 지난 실행이면 그 마감 시각을 돌려준다(아니면 None).
+
+    VIDEO_ID 를 지정한 수동 실행은 마감과 무관하게 그 영상만 기다리므로 빼고,
+    POLL_UNTIL_KST 를 지정했으면 그 시각을 마감으로 본다.
+    """
+    if os.environ.get("VIDEO_ID", "").strip():
+        return None
+    now = datetime.now(KST)
+    poll = os.environ.get("POLL_UNTIL_KST", "").strip()
+    if poll:
+        try:
+            hh, mm = map(int, poll.split(":"))
+            until = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        except ValueError:
+            until = CLOCK["deadline"]
+    else:
+        until = CLOCK["deadline"]
+    return until if now >= until else None
+
+
 def main():
+    late = deadline_if_passed()
+    if late:
+        # ★32 밤에 뒤늦게 뜬 예약 실행 — 조회 한 번 하고 '확인 불가' 실패 메일을 보내지 않는다
+        result(f"skipped: 라이브 찾기 마감({late:%H:%M} KST)이 이미 지난 실행 — 조용히 건너뜀")
+        return
     found = find_live()
     if not found:
         # ★23 늦게 떠서 방송을 놓쳤을 수 있다 → 최근에 끝난 방송이 있으면 자막으로 대체
