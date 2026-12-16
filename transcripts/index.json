@@ -257,10 +257,13 @@
  },
  "53GtwIi8YoE": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 15387,
+  "duration_sec": 2186,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월16일] \"코 막고라도 엔비디아 보유\"...메모리는 여전히 불안",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797433133
  },
  "5PRnjUbMY6A": {
   "channel": "hkwowtv",
