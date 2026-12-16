@@ -134,16 +134,6 @@
   "title": "[플러스 라이브] 연말 랠리, 이번주에 달렸다...젠슨 황 청문회와 11월 고용",
   "uploaded_epoch": 1795990013
  },
- "17aIDW7Qz4k": {
-  "channel": "hkwowtv",
-  "chars": 1010,
-  "duration_sec": 116,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "11월 2일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
-  "uploaded_epoch": 1793573731
- },
  "2-YnoFMbu_I": {
   "channel": "hkwowtv",
   "chars": 902,
@@ -758,6 +748,13 @@
   "source": "caption",
   "title": "대체 불가 인력 젠슨 황이 빠진 앞으로의 AI 산업은 | 월가백브리핑",
   "uploaded_epoch": 1794625232
+ },
+ "GfxXutbM7MU": {
+  "channel": "hkwowtv",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "December 17 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
+  "uploaded_epoch": 0
  },
  "GuaJkS0PT4o": {
   "ok": false,
