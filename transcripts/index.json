@@ -1614,10 +1614,13 @@
  },
  "eD1p5uDau9Q": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "AI Gets Smarter, but the Growth Formulas for OpenAI and Anthropic Are Shaky | Kim In-yeop’s Silic...",
-  "uploaded_epoch": 0
+  "chars": 12249,
+  "duration_sec": 1318,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "AI는 똑똑해지는데…흔들리는 오픈AI·앤트로픽 성장 공식 | 김인엽의 실리콘밸리나우",
+  "uploaded_epoch": 1797498024
  },
  "eWx_eH205EA": {
   "channel": "hkwowtv",
