@@ -562,10 +562,13 @@
  },
  "C_DfX7ZPUng": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 15579,
+  "duration_sec": 2033,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월17일] 트럼프의 엔비디아 구출작전...마이크론 실적 앞두고 월가 긴장",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797519502
  },
  "CsIkZEzNxiY": {
   "channel": "hkgm",
