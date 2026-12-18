@@ -1015,16 +1015,6 @@
   "title": "[박신영의 클로징벨 요것만-11월19일] 엔비디아 2.9% 하락...앤트로픽 공모가 83달러",
   "uploaded_epoch": 1795038835
  },
- "N_JXlcBFB5M": {
-  "channel": "hkgm",
-  "chars": 14436,
-  "duration_sec": 1840,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 개장전 요것만-11월3일] 저가매수 유입...반도체 생명력 어디까지?",
-  "uploaded_epoch": 1793717592
- },
  "ODYfK9a58go": {
   "channel": "hkgm",
   "chars": 12351,
@@ -2389,6 +2379,13 @@
   "source": "audio",
   "title": "[김현석의 월나우-12월3일] 조정 예상해 온 비관론자...\"7500 넘으면 항복\" | 세일즈포스 시간 외 급락 2026-12-03 07:09",
   "uploaded_epoch": 1796249348
+ },
+ "yRilxXi8E8c": {
+  "channel": "hkgm",
+  "duration_sec": 938,
+  "ok": false,
+  "title": "[박신영의 개장전 요것만-12월18일] 산타랠리 복병 마이크론...'네 마녀의 날' 운명은?",
+  "uploaded_epoch": 1797604349
  },
  "y_oI6FX6H5g": {
   "channel": "hkgm",
