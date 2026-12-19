@@ -230,10 +230,13 @@
  },
  "4bcqTTBSCrk": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Anthropic: Was Aschenbrenner Right? OpenAI Unveils 'Jarvis' | Wall Street Backbriefing",
-  "uploaded_epoch": 0
+  "chars": 10188,
+  "duration_sec": 1091,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "앤트로픽, 아셴브레너가 맞다?...'자비스' 꺼낸 오픈AI | 월가백브리핑",
+  "uploaded_epoch": 1797678002
  },
  "4yb-QgodD30": {
   "channel": "hkwowtv",
@@ -1054,10 +1057,13 @@
  },
  "Pg_8RrI8azU": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 15715,
+  "duration_sec": 1764,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "엔비디아 무이자할부의 속내...월가가 보는 마이크론의 고점 | 월가백브리핑",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797649222
  },
  "Pu_KJDlFmHQ": {
   "channel": "hkgm",
