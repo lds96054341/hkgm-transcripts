@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-19T01:50:15+00:00",
- "last_run_kst": "2026-12-19 10:50:15 KST",
+ "last_run_utc": "2026-12-19T09:59:08+00:00",
+ "last_run_kst": "2026-12-19 18:59:08 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -28,6 +28,12 @@
    "id": "lQxkcBGT--Y",
    "channel": "hkwowtv",
    "state": "cached"
+  },
+  {
+   "id": "Pg_8RrI8azU",
+   "channel": "hkgm",
+   "state": "no_subtitle",
+   "error": "ues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\n || [audio/default] WARNING: [youtube] Pg_8RrI8azU: Unable to download API page: / ERROR: [youtube] Pg_8RrI8azU: Failed to extract any player response | [audio/tv] WARNING: [youtube] Pg_8RrI8azU: Unable to download API page: / ERROR: [youtube] Pg_8RrI8azU: Failed to extract any player response | [audio/web_safari] WARNING: [youtube] Pg_8RrI8azU: Unable to download API page: / ERROR: [youtube] Pg_8RrI8azU: Failed to extract any player response | [audio/mweb] WARNING: [youtube] Pg_8RrI8azU: Unable to download API page: / ERROR: [youtube] Pg_8RrI8azU: Failed to extract any player response"
   },
   {
    "id": "Z02G1DXRn6o",
@@ -98,14 +104,9 @@
    "id": "2ULLkZTpf6Q",
    "channel": "hkgm",
    "state": "cached"
-  },
-  {
-   "id": "WzXmDuKrlfs",
-   "channel": "hkgm",
-   "state": "cached"
   }
  ],
- "whisper_used": 0,
+ "whisper_used": 1,
  "health": {
   "cookie": {
    "status": "ok",
@@ -123,7 +124,7 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 365.0,
+   "days_left": 364.6,
    "note": ""
   },
   "pot_provider": "ok",
@@ -134,10 +135,12 @@
   "audio_disabled": false,
   "fetched": 0,
   "by_caption": 0,
-  "failed": 0,
+  "failed": 1,
   "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
-  "warnings": []
+  "warnings": [
+   "이번 회차 신규 수집 0건(실패 1건) — 리포트는 기사 기반으로 작성해야 합니다."
+  ]
  }
 }
