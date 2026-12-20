@@ -297,10 +297,13 @@
  },
  "5ufMw_qIFG4": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 22752,
+  "duration_sec": 3138,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/21 #당잠사] 엔비디아 논란 속 AI 규제 강화ㅣ美 상원, 중국 AI칩 수출통제 패키지 통과ㅣ앤트로픽, AI 사전학습 차단ㅣ#엔비디아 #앤트로픽 #애플",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1797801845
  },
  "65EO7MrOoh8": {
   "channel": "hkgm",
@@ -2284,8 +2287,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[플러스 라이브-12월 21일]방화범한테서 소화기 사는 격?...AI 보안 우려하는 앤트로픽·MS",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[플러스 라이브-12월 21일]방화범한테서 소화기 사는 격?...AI 보안 우려하는 앤트로픽·MS 2026-12-21 07:13",
+  "uploaded_epoch": 1797803457
  },
  "xQDWDFQkFIw": {
   "channel": "hkgm",
