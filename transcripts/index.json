@@ -769,10 +769,13 @@
  },
  "HFPw9oSR9qs": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 21 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 429,
+  "duration_sec": 57,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 21일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1797807665
  },
  "HUjlzrUM7OA": {
   "channel": "hkgm",
@@ -2282,10 +2285,13 @@
  },
  "xJL37eaxohU": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 10053,
+  "duration_sec": 1310,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[플러스 라이브-12월 21일]방화범한테서 소화기 사는 격?...AI 보안 우려하는 앤트로픽·MS",
-  "uploaded_epoch": 1797803457
+  "uploaded_epoch": 1797805471
  },
  "xQDWDFQkFIw": {
   "channel": "hkgm",
