@@ -118,10 +118,13 @@
  },
  "1-nmWCYm9w8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Not a Santa Rally, but a Gamma Rally?... For Buy Timing, \"Look Only at OO\" | Wall Street Backbrie...",
-  "uploaded_epoch": 0
+  "chars": 4282,
+  "duration_sec": 480,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "산타랠리 아니라 감마랠리?...매수 타이밍 \"OO만 봐라\" | 월가백브리핑",
+  "uploaded_epoch": 1797735609
  },
  "12PU2HvotsA": {
   "chars": 272,
