@@ -1286,8 +1286,7 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "pending": "upcoming",
-  "title": "[박신영의 클로징벨 요것만-12월22일] 미국장 마감 요약 방송",
+  "title": "[박신영의 클로징벨 요것만-12월22일] 맥7이 겨우 지킨 강세장...반도체 ·금리는 여전히 위험",
   "uploaded_epoch": 1797887219
  },
  "W2wopIRG_oM": {
@@ -2119,8 +2118,7 @@
   "channel": "hkwowtv",
   "duration_sec": 0,
   "ok": false,
-  "pending": "live",
-  "title": "[🔴12/22 #당잠사] 뉴욕증시, 4거래일 연속 상승ㅣ10년물 국채금리 5% 재돌파ㅣ앤트로픽, 나스닥100 편입ㅣ스트래티지, 비트코인 8주 연속 매입ㅣ#엔비디아 #알파벳 #AMD 2026-12-22 06:11",
+  "title": "[🔴12/22 #당잠사] 뉴욕증시, 4거래일 연속 상승ㅣ10년물 국채금리 5% 재돌파ㅣ앤트로픽, 나스닥100 편입ㅣ스트래티지, 비트코인 8주 연속 매입ㅣ#엔비디아 #알파벳 #AMD",
   "uploaded_epoch": 1797883897
  },
  "qfncnFm68UY": {
@@ -2175,6 +2173,13 @@
   "title": "[박신영의 클로징벨 요것만-12월8일] 젠슨황 대신 러트닉이 희생하나 | 테슬라 ·스페이스X 내년 합병 추진?",
   "uploaded_epoch": 1796680259
  },
+ "trhgXq8BjEs": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[김현석의 월나우-12월22일] 앤트로픽의 편입 첫날, 12% 급락하다 7% 회복...버리는 \"숏칠 때 다 됐다\"",
+  "uploaded_epoch": 0
+ },
  "tuUdyHOXQtI": {
   "channel": "hkgm",
   "chars": 4590,
@@ -2214,16 +2219,6 @@
   "source": "caption",
   "title": "12월 15일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
   "uploaded_epoch": 1797289584
- },
- "uaTij_y-7eI": {
-  "channel": "hkgm",
-  "chars": 7489,
-  "duration_sec": 912,
-  "lang": "whisper-small",
-  "ok": true,
-  "source": "audio",
-  "title": "[박신영의 클로징벨 요것만-11월7일] 나스닥 반등 성공...시장은 여전히 불안",
-  "uploaded_epoch": 1794001642
  },
  "ugFWgZTMmco": {
   "ok": false,
