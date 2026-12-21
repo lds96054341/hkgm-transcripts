@@ -1284,10 +1284,13 @@
  },
  "VBPoLwWhPTU": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 3698,
+  "duration_sec": 485,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월22일] 맥7이 겨우 지킨 강세장...반도체 ·금리는 여전히 위험",
-  "uploaded_epoch": 1797887219
+  "uploaded_epoch": 1797889396
  },
  "W2wopIRG_oM": {
   "ok": false,
@@ -2116,10 +2119,13 @@
  },
  "qe-ivdP4j9o": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 24102,
+  "duration_sec": 3210,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/22 #당잠사] 뉴욕증시, 4거래일 연속 상승ㅣ10년물 국채금리 5% 재돌파ㅣ앤트로픽, 나스닥100 편입ㅣ스트래티지, 비트코인 8주 연속 매입ㅣ#엔비디아 #알파벳 #AMD",
-  "uploaded_epoch": 1797883897
+  "uploaded_epoch": 1797888374
  },
  "qfncnFm68UY": {
   "channel": "hkgm",
@@ -2177,8 +2183,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월22일] 앤트로픽의 편입 첫날, 12% 급락하다 7% 회복...버리는 \"숏칠 때 다 됐다\"",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월22일] 앤트로픽의 편입 첫날, 12% 급락하다 7% 회복...버리는 \"숏칠 때 다 됐다\" 2026-12-22 07:14",
+  "uploaded_epoch": 1797888725
  },
  "tuUdyHOXQtI": {
   "channel": "hkgm",
@@ -2263,18 +2270,6 @@
   "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월17일] 트럼프 풋이 살린 증시...마이크론 실적이 다음 시험대",
   "uploaded_epoch": 1797457815
- },
- "vt8us98Mpls": {
-  "channel": "hkgm",
-  "chars": 18270,
-  "coverage": 0.98,
-  "duration_sec": 2424,
-  "lang": "whisper-small",
-  "live_record": true,
-  "ok": true,
-  "source": "audio",
-  "title": "[김현석의 월나우-11월7일] 기술주 다음 주에 달렸다...⑴ 코어위브 실적 ⑵ 앤트로픽 IPO 여부 2026-11-06 22:14",
-  "uploaded_epoch": 1794003200
  },
  "w4OBX-JoHtM": {
   "ok": false,
