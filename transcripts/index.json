@@ -337,10 +337,13 @@
  },
  "6s4FUSK50lM": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 21 Global Market Update in 1 Minute✅ #WhileYouWereSleeping #GoodMorningHankyungGlobalMar...",
-  "uploaded_epoch": 0
+  "chars": 767,
+  "duration_sec": 82,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 21일 글로벌 1분 시황✅ #당잠사 #굿모닝한경글로벌마켓 #1분시황",
+  "uploaded_epoch": 1797809442
  },
  "7-EnIQAsTz4": {
   "channel": "hkgm",
@@ -846,10 +849,13 @@
  },
  "IrksTOfWxeA": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 21 Issue Inside🌠 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 441,
+  "duration_sec": 54,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 21일 이슈인사이드🌠 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1797808474
  },
  "JLpZ0qjtmhg": {
   "channel": "hkwowtv",
@@ -1396,10 +1402,13 @@
  },
  "YrNo9j9v32E": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 21 Issue Inside⭐ #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 543,
+  "duration_sec": 68,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 21일 이슈인사이드⭐ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1797809701
  },
  "YzbpbX-u9Wc": {
   "channel": "hkgm",
