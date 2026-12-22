@@ -761,10 +761,13 @@
  },
  "GIxRQrgdyKg": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-market Briefing - Dec 22] U.S. AI Chip Export Ban to China Sparks Fears of...",
-  "uploaded_epoch": 0
+  "chars": 14093,
+  "duration_sec": 1856,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월22일] 美, AI칩 중국 수출 통제에 산타랠리 조기 종료 우려",
+  "uploaded_epoch": 1797951211
  },
  "GVwAbKaBRIs": {
   "channel": "hkgm",
