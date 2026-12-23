@@ -222,8 +222,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월24일] PCE 물가 실망스러웠지만...\"기술주, 싸서 지나칠 수 없다\" | 휴전 연장…수출통제 거부권?",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월24일] PCE 물가 실망스러웠지만...\"기술주, 싸서 지나칠 수 없다\" | 휴전 연장…수출통제 거부권? 2026-12-24 07:22",
+  "uploaded_epoch": 1798061779
  },
  "4bcqTTBSCrk": {
   "channel": "hkgm",
@@ -1461,10 +1462,13 @@
  },
  "ZRRAT77qUv0": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 22998,
+  "duration_sec": 3049,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/24 #당잠사] PCE 전년비 3.8%↑…근원물가 3년래 최고ㅣASML, 대중 반도체 수출통제 법안 반대 로비ㅣ#엔비디아 #브로드컴 #ASML",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798060961
  },
  "ZxvahVitN1c": {
   "channel": "hkgm",
@@ -2289,10 +2293,13 @@
  },
  "u9uac3pcF64": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 4609,
+  "duration_sec": 688,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월24일] 트럼프가 살린 산타랠리...유가 내리고, 中 무역휴전 연장",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798062277
  },
  "uFYOi_E9Y2E": {
   "channel": "hkwowtv",
