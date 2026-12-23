@@ -1156,10 +1156,13 @@
  },
  "RzkSeNJ2EEw": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Wall Street advises focusing on next year's strategy rather than expecting a Santa Rally | Wall S...",
-  "uploaded_epoch": 0
+  "chars": 6809,
+  "duration_sec": 856,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "산타랠리 기대하기보다 내년 전략에 집중하라는 월가 조언을 전합니다. | 월가아나토미",
+  "uploaded_epoch": 1797988959
  },
  "S60jbNrpquY": {
   "channel": "hkgm",
@@ -2178,10 +2181,13 @@
  },
  "qdHOIgbfVZQ": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 23rd Issue Inside🌠 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIs...",
-  "uploaded_epoch": 0
+  "chars": 1112,
+  "duration_sec": 132,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 23일 이슈인사이드🌠 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1797986055
  },
  "qe-ivdP4j9o": {
   "channel": "hkwowtv",
@@ -2259,10 +2265,13 @@
  },
  "ttpfpjeeX0I": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 23 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 689,
+  "duration_sec": 89,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 23일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1797985151
  },
  "tuUdyHOXQtI": {
   "channel": "hkgm",
