@@ -1860,10 +1860,13 @@
  },
  "iZzy94VfwEU": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Brief-Dec 23] Trump's 2 AM Warning... Triple Whammy Hits Semiconduc...",
-  "uploaded_epoch": 0
+  "chars": 17330,
+  "duration_sec": 2387,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월23일] 트럼프의 새벽 2시 경고...반도체 덮친 3중고",
+  "uploaded_epoch": 1798038211
  },
  "iz2YrOsrinA": {
   "channel": "hkwowtv",
@@ -2208,10 +2211,13 @@
  },
  "rYmRZqLfycc": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 4928,
+  "duration_sec": 852,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[김현석의 브레이킹 뉴스] 11월 PCE(개인소비지출) 물가 발표! 12월 23일 오후 10시30분 L.I.V.E",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798050348
  },
  "sxWXvP5AHec": {
   "channel": "hkgm",
