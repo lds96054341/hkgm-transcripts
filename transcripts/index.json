@@ -1051,10 +1051,13 @@
  },
  "PeTMvdlGn8k": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 24 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 1396,
+  "duration_sec": 179,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 24일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1798067760
  },
  "Pg_8RrI8azU": {
   "channel": "hkgm",
