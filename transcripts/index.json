@@ -2263,10 +2263,13 @@
  },
  "spPOFu1IYS8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 11663,
+  "duration_sec": 1601,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월24일] 산타랠리 시작?... 금·은도 들썩 | 월가가 주목한 27년간 단 두 번의 신호",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798124017
  },
  "sxWXvP5AHec": {
   "channel": "hkgm",
