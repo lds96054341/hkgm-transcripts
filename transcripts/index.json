@@ -1706,10 +1706,13 @@
  },
  "ey3pRQa_Sw8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Started in a Garage, Restarted in the Kitchen... Big Tech is Now in 'Founder Mode' | Kim In-yeop’...",
-  "uploaded_epoch": 0
+  "chars": 7364,
+  "duration_sec": 776,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "차고에서 창업, 주방에서 재창업…빅테크는 지금 ‘파운더 모드’ | 김인엽의 실리콘밸리나우",
+  "uploaded_epoch": 1798102839
  },
  "ezEqdoQUwKM": {
   "channel": "hkwowtv",
