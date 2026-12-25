@@ -146,10 +146,13 @@
  },
  "23_PT9890gw": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "\"S&P to rebound only after falling below 7,000\"…Man Group’s 2027 winners and losers | Direct Inte...",
-  "uploaded_epoch": 0
+  "chars": 16981,
+  "duration_sec": 1236,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "\"S&P, 7천 밑돈 뒤에야 반등\"…맨그룹이 본 2027년 승자와 패자ㅣ직격 인터뷰",
+  "uploaded_epoch": 1798203621
  },
  "2ULLkZTpf6Q": {
   "channel": "hkgm",
