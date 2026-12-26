@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-26T02:43:21+00:00",
- "last_run_kst": "2026-12-26 11:43:21 KST",
+ "last_run_utc": "2026-12-26T10:56:07+00:00",
+ "last_run_kst": "2026-12-26 19:56:07 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -48,6 +48,12 @@
    "id": "ttpfpjeeX0I",
    "channel": "hkwowtv",
    "state": "cached"
+  },
+  {
+   "id": "jil30yHje-M",
+   "channel": "hkgm",
+   "state": "no_subtitle",
+   "error": "자막 트랙 없음(default,tv,web_safari,mweb) → 음성 받아쓰기로 전환 || [audio/default] ERROR: [youtube] jil30yHje-M: Video unavailable. This content isn’t available. | [audio/tv] ERROR: [youtube] jil30yHje-M: Video unavailable. This content isn’t available. | [audio/web_safari] ERROR: [youtube] jil30yHje-M: Video unavailable. This content isn’t available. | [audio/mweb] ERROR: [youtube] jil30yHje-M: Video unavailable. This content isn’t available."
   },
   {
    "id": "2EumXOsOZwg",
@@ -118,14 +124,9 @@
    "id": "AT-RfvwPWck",
    "channel": "hkgm",
    "state": "cached"
-  },
-  {
-   "id": "pOKs6D4VoFc",
-   "channel": "hkgm",
-   "state": "cached"
   }
  ],
- "whisper_used": 0,
+ "whisper_used": 1,
  "health": {
   "cookie": {
    "status": "ok",
@@ -143,7 +144,7 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 357.9,
+   "days_left": 357.6,
    "note": ""
   },
   "pot_provider": "ok",
@@ -154,12 +155,13 @@
   "audio_disabled": false,
   "fetched": 0,
   "by_caption": 0,
-  "failed": 0,
+  "failed": 1,
   "live_pending": 0,
   "live_record": "월나우 방송 없음 — 오늘 채널에 월나우가 올라오지 않음(집 노트북 녹음 실행이 마감까지 확인, https://github.com/lds96054341/hkgm-transcripts/actions/runs/51840392123)",
   "whisper_errors": 0,
   "warnings": [
-   "월나우 방송 없음 — 오늘 채널에 월나우가 올라오지 않음(집 노트북 녹음 실행이 마감까지 확인, https://github.com/lds96054341/hkgm-transcripts/actions/runs/51840392123)"
+   "월나우 방송 없음 — 오늘 채널에 월나우가 올라오지 않음(집 노트북 녹음 실행이 마감까지 확인, https://github.com/lds96054341/hkgm-transcripts/actions/runs/51840392123)",
+   "이번 회차 신규 수집 0건(실패 1건) — 리포트는 기사 기반으로 작성해야 합니다."
   ]
  }
 }
