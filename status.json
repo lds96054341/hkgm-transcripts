@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-26T01:40:37+00:00",
- "last_run_kst": "2026-12-26 10:40:37 KST",
+ "last_run_utc": "2026-12-26T02:11:27+00:00",
+ "last_run_kst": "2026-12-26 11:11:27 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -52,18 +52,12 @@
   {
    "id": "2EumXOsOZwg",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 5112
+   "state": "cached"
   },
   {
    "id": "5GA1qDQ3S88",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 24626
+   "state": "cached"
   },
   {
    "id": "23_PT9890gw",
@@ -153,13 +147,13 @@
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.10 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.10 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
   "bot_blocked": 0,
   "caption_bot_blocked": 0,
   "audio_disabled": false,
-  "fetched": 2,
-  "by_caption": 2,
+  "fetched": 0,
+  "by_caption": 0,
   "failed": 0,
   "live_pending": 0,
   "live_record": "월나우 방송 없음 — 오늘 채널에 월나우가 올라오지 않음(집 노트북 녹음 실행이 마감까지 확인, https://github.com/lds96054341/hkgm-transcripts/actions/runs/51840392123)",
