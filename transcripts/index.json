@@ -156,10 +156,13 @@
  },
  "2EumXOsOZwg": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The Sweet Legacy Buffett Left Behind… The Secret of 140-Year-Old Coca-Cola with 62% Profit Margin...",
-  "uploaded_epoch": 0
+  "chars": 5112,
+  "duration_sec": 686,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "버핏이 남기고 간 달콤한 유산…한 병 팔면 62%가 남는 140년 코카콜라의 비밀 | 바이아메리카 in 뉴욕",
+  "uploaded_epoch": 1798243217
  },
  "2ULLkZTpf6Q": {
   "channel": "hkgm",
@@ -256,10 +259,13 @@
  },
  "5GA1qDQ3S88": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The Santa Rally is a God-sent opportunity... A storm is coming in the first half of next year | D...",
-  "uploaded_epoch": 0
+  "chars": 24626,
+  "duration_sec": 1536,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "산타랠리는 신이 준 기회...내년 상반기 폭풍 온다 | 직격인터뷰",
+  "uploaded_epoch": 1798239628
  },
  "5ZV3XFsWO1U": {
   "channel": "hkwowtv",
