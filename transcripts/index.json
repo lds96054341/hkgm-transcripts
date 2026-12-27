@@ -2351,10 +2351,13 @@
  },
  "wcxmJcmEQUo": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Two Conditions to Stop Interest Rate Hikes",
-  "uploaded_epoch": 0
+  "chars": 420,
+  "duration_sec": 52,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "금리 인상 멈출 조건 두 가지",
+  "uploaded_epoch": 1798372807
  },
  "wgvcb9hGqNQ": {
   "channel": "hkgm",
