@@ -327,6 +327,13 @@
   "title": "[박신영의 클로징벨 요것만-12월19일] 뉴욕증시 3일 연속 상승...반도체주는 마이크론發 약세",
   "uploaded_epoch": 1797630482
  },
+ "7EChF4mo_sE": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[김현석의 월나우-12월29일] 한국 시간 기준 오전 7시 LIVE",
+  "uploaded_epoch": 0
+ },
  "7EHcrP6Wn0U": {
   "channel": "hkgm",
   "chars": 12242,
@@ -443,16 +450,6 @@
   "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월12일] 심폐소생으로 살아난 기술주...홀로 질주하는 메타",
   "uploaded_epoch": 1797025659
- },
- "A7REqASCMDo": {
-  "channel": "hkgm",
-  "chars": 14022,
-  "duration_sec": 1866,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 개장전 요것만-11월13일] 젠슨 황, 떠나기 전 임원들과 갈등?...\"주주들은 오히려 좋을 수도\"",
-  "uploaded_epoch": 1794581605
  },
  "AT-RfvwPWck": {
   "channel": "hkgm",
@@ -1498,15 +1495,12 @@
   "title": "12월 2 8일 이슈인사이드✨ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
   "uploaded_epoch": 1798427227
  },
- "aF0fHSQow3w": {
+ "aYuYeRqyEBI": {
   "channel": "hkgm",
-  "chars": 8090,
-  "duration_sec": 1028,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 클로징벨 요것만-11월 14일]\"AI 대변인이 사라졌다\"…AMD·브로드컴도 급락",
-  "uploaded_epoch": 1794606681
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[박신영의 클로징벨 요것만-12월29일] 쿠바발 충격, 중국발 악재...마이크론엔 CXMT 역습",
+  "uploaded_epoch": 0
  },
  "aig2WN5150s": {
   "ok": false,
@@ -2143,6 +2137,13 @@
   "title": "[🔴12/14 #당잠사] 기술주 반발 매수 속 나스닥·필라델피아반도체 상승ㅣ트럼프, 임시예산안 서명ㅣ네오클라우드 이틀째 하락ㅣ국제유가, 4개월래 최저ㅣ#엔비디아 #구글 #앤트로픽",
   "uploaded_epoch": 1797196989
  },
+ "qaMhumekH8c": {
+  "channel": "hkwowtv",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[🔴12/29 #당잠사] 트럼프 “쿠바 미사일·드론 기지 정밀타격…보복 시 강력 대응” | 미 달러화 강세 | 미, CXMT 군사기업 명단서 제외 | #엔비디아 #마이크론 #테슬라",
+  "uploaded_epoch": 0
+ },
  "qcSoHB1YnfY": {
   "channel": "hkwowtv",
   "chars": 715,
@@ -2202,6 +2203,13 @@
   "source": "caption",
   "title": "[김현석의 브레이킹 뉴스] 11월 PCE(개인소비지출) 물가 발표! 12월 23일 오후 10시30분 L.I.V.E",
   "uploaded_epoch": 1798050348
+ },
+ "sN_G3wdI6fQ": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[Park Shin-young's Pre-market Briefing - Dec 28] A wrench in the Santa rally... The wealthy are c...",
+  "uploaded_epoch": 0
  },
  "sVZ4lR1Tv20": {
   "channel": "hkwowtv",
