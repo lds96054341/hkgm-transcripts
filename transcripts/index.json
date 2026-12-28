@@ -1490,10 +1490,13 @@
  },
  "_vK0pY_ZT5A": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 28 Issue Inside✨ #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 546,
+  "duration_sec": 66,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 2 8일 이슈인사이드✨ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1798427227
  },
  "aF0fHSQow3w": {
   "channel": "hkgm",
@@ -1623,10 +1626,13 @@
  },
  "dhjV93Wis_o": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "Only South Korea is Hype for Nuclear Subs… Why the U.S. is Lukewarm | Lee Sang-eun's Washington Now",
-  "uploaded_epoch": 0
+  "chars": 13429,
+  "duration_sec": 1408,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "한국만 뜨거운 '핵잠'…미국이 미적지근한 까닭 | 이상은의 워싱턴나우",
+  "uploaded_epoch": 1798432237
  },
  "e1rELReAES8": {
   "channel": "hkgm",
