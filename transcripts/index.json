@@ -331,8 +331,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월29일] 한국 시간 기준 오전 7시 LIVE",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월29일] 한국 시간 기준 오전 7시 LIVE 2026-12-29 07:14",
+  "uploaded_epoch": 1798493005
  },
  "7EHcrP6Wn0U": {
   "channel": "hkgm",
@@ -1497,10 +1498,13 @@
  },
  "aYuYeRqyEBI": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 6839,
+  "duration_sec": 978,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월29일] 쿠바발 충격, 중국발 악재...마이크론엔 CXMT 역습",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798493894
  },
  "aig2WN5150s": {
   "ok": false,
@@ -2139,10 +2143,13 @@
  },
  "qaMhumekH8c": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 22743,
+  "duration_sec": 3098,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/29 #당잠사] 트럼프 “쿠바 미사일·드론 기지 정밀타격…보복 시 강력 대응” | 미 달러화 강세 | 미, CXMT 군사기업 명단서 제외 | #엔비디아 #마이크론 #테슬라",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798493032
  },
  "qcSoHB1YnfY": {
   "channel": "hkwowtv",
@@ -2206,10 +2213,13 @@
  },
  "sN_G3wdI6fQ": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-market Briefing - Dec 28] A wrench in the Santa rally... The wealthy are c...",
-  "uploaded_epoch": 0
+  "chars": 12881,
+  "duration_sec": 1813,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월28일] 산타랠리에 날아든 변수...부자들은 AI 줄인다",
+  "uploaded_epoch": 1798469743
  },
  "sVZ4lR1Tv20": {
   "channel": "hkwowtv",
