@@ -1714,10 +1714,13 @@
  },
  "frZW9pRbdZQ": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 1076,
+  "duration_sec": 132,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "12월 28일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798424819
  },
  "fxQXeluelzY": {
   "channel": "hkgm",
