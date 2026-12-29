@@ -2546,9 +2546,12 @@
  },
  "zkyrNYnAZTc": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 29 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #GlobalKeyIssues",
-  "uploaded_epoch": 0
+  "chars": 671,
+  "duration_sec": 86,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 29일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1798505608
  }
 }
