@@ -361,10 +361,13 @@
  },
  "7cfvgnisljw": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 13101,
+  "duration_sec": 1772,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월29일] 월가 강세론자의 경고...산타랠리 또다른 복병은?",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798556031
  },
  "7psbyr6mxfA": {
   "channel": "hkwowtv",
