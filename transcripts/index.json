@@ -176,10 +176,13 @@
  },
  "2yErLvbdaoE": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 22034,
+  "duration_sec": 3048,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[🔴12/30 #당잠사] 구글 “사이버 공격으로 제미나이 코드 탈취” | 10년물 국채금리 장중 5.1% 터치 | 스페이스X, 루나링크 구축 추진 | #알파벳 #스페이스X #모더나",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798579382
  },
  "315gJks9H6E": {
   "channel": "hkwowtv",
@@ -551,8 +554,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월30일] 산타랠리 2일째도 하락...7일 연속 떨어진 마이크론 | 골드만 토니 P가 보는 내년",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월30일] 산타랠리 2일째도 하락...7일 연속 떨어진 마이크론 | 골드만 토니 P가 보는 내년 2026-12-30 07:14",
+  "uploaded_epoch": 1798579980
  },
  "BtTgsh0Hl0E": {
   "channel": "hkgm",
@@ -973,10 +977,13 @@
  },
  "MyiM4hFsgNI": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 5055,
+  "duration_sec": 742,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월30일] AI 거물 5인 청문회행...미국 국채의 이상 신호",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798581135
  },
  "N5ATdKss8Pw": {
   "ok": false,
