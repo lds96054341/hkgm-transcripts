@@ -1035,11 +1035,15 @@
  },
  "OtXWjAXFYq8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "pending": "live",
-  "title": "[김현석의 월나우-12월31일] 한국 시간 기준 오전 7시 LIVE 2026-12-31 07:13",
-  "uploaded_epoch": 1798666585
+  "chars": 14904,
+  "coverage": 0.98,
+  "duration_sec": 1982,
+  "lang": "whisper-small",
+  "live_record": true,
+  "ok": true,
+  "source": "audio",
+  "title": "[김현석의 월나우-12월31일] 한국 시간 기준 오전 7시 LIVE 2026-12-31 07:11",
+  "uploaded_epoch": 1798668410
  },
  "P76jZE8gOWI": {
   "channel": "hkgm",
