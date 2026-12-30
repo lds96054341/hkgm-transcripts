@@ -1989,10 +1989,13 @@
  },
  "kI_RXrwvw9E": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 15643,
+  "duration_sec": 2156,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 개장전 요것만-12월30일] 심상치 않은 달러 질주...엔비디아 겨냥한 삼각동맹",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798642831
  },
  "kad-_gjKwdw": {
   "channel": "hkgm",
