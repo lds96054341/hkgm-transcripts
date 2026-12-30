@@ -1037,8 +1037,9 @@
   "channel": "hkgm",
   "duration_sec": 0,
   "ok": false,
-  "title": "[김현석의 월나우-12월31일] 한국 시간 기준 오전 7시 LIVE",
-  "uploaded_epoch": 0
+  "pending": "live",
+  "title": "[김현석의 월나우-12월31일] 한국 시간 기준 오전 7시 LIVE 2026-12-31 07:13",
+  "uploaded_epoch": 1798666585
  },
  "P76jZE8gOWI": {
   "channel": "hkgm",
@@ -1487,10 +1488,13 @@
  },
  "Z_9u3AEmvCg": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 7405,
+  "duration_sec": 1056,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
   "title": "[박신영의 클로징벨 요것만-12월31일] AI가 잘될수록 금리가 오른다?...머스크, 앤트로픽이 필요한 이유",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798667504
  },
  "ZxvahVitN1c": {
   "channel": "hkgm",
