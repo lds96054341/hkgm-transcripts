@@ -1205,10 +1205,13 @@
  },
  "SqyMvH6lf_8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "The New World Order Envisioned by Trump | Wall Street Anatomy",
-  "uploaded_epoch": 0
+  "chars": 7321,
+  "duration_sec": 924,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "트럼프가 그리는 새로운 세계 질서 | 월가아나토미",
+  "uploaded_epoch": 1798592423
  },
  "SzHeL8Nj1jE": {
   "channel": "hkgm",
@@ -1757,10 +1760,13 @@
  },
  "fKbeX29gCSE": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 30 Issue Inside🌙 #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 619,
+  "duration_sec": 78,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 30일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1798592687
  },
  "fQLpvhNjAN4": {
   "ok": false,
@@ -2387,10 +2393,13 @@
  },
  "uUuOWpElf2s": {
   "channel": "hkwowtv",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "December 30 Issue Inside⭐ #WhileYouWereSleeping #GoodMorningHankyungGlobalMarket #MajorGlobalIssues",
-  "uploaded_epoch": 0
+  "chars": 1120,
+  "duration_sec": 144,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "12월 30일 이슈인사이드⭐ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
+  "uploaded_epoch": 1798593349
  },
  "ugFWgZTMmco": {
   "ok": false,
