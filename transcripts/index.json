@@ -690,16 +690,6 @@
   "title": "12월 08일 이슈인사이드🌙 #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
   "uploaded_epoch": 1796685351
  },
- "ERcTmUjF8m8": {
-  "channel": "hkwowtv",
-  "chars": 24802,
-  "duration_sec": 3327,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[🔴11/17 #당잠사] ”엔비디아, 젠슨 황 복귀 고려 안해” | 미, 중 AI 반도체 우회 이용 차단 | 워시 \"AI 영향 시나리오 마련 중” | #엔비디아 #마이크론 #구글",
-  "uploaded_epoch": 1794864433
- },
  "ETJ1wgrC3Cs": {
   "channel": "hkgm",
   "chars": 5655,
@@ -979,6 +969,14 @@
   "title": "12월 15일 이슈인사이드✨ #당잠사 #굿모닝한경글로벌마켓 #글로벌주요이슈",
   "uploaded_epoch": 1797290467
  },
+ "MhuUMYbVhpQ": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "pending": "upcoming",
+  "title": "[김현석의 월나우-1월1일] 트럼프가 망친 마지막 날...\"다리오 황제\" 삭스의 비판 | 앤트로픽 6% 폭락",
+  "uploaded_epoch": 1798752855
+ },
  "MvwuqXhhCEw": {
   "channel": "hkgm",
   "chars": 14828,
@@ -1161,6 +1159,13 @@
   "source": "caption",
   "title": "\"젠슨 황, 경영은 딴 사람에게 맡겨야\"",
   "uploaded_epoch": 1797768014
+ },
+ "RkG5y8QEN_E": {
+  "channel": "hkgm",
+  "duration_sec": 0,
+  "ok": false,
+  "title": "[박신영의 클로징벨 요것만-1월1일] AI로 뜨거웠던 2026년, 싸늘한 마무리 | 앤트로픽 급락…안전이 독 됐나",
+  "uploaded_epoch": 0
  },
  "RqCXUpZJNQA": {
   "channel": "hkwowtv",
@@ -1597,16 +1602,6 @@
   "source": "caption",
   "title": "[🔴12/09 #당잠사]뉴욕증시, 3거래일 만에 반등ㅣ엔비디아 칩 유출 추가 기소ㅣ\"이란, 100일 응징의 시간\"ㅣ\"AI, 인간 통제 벗어나고 있어\"ㅣ#엔비디아 #MSFT #아마존",
   "uploaded_epoch": 1796765237
- },
- "bc2-Rv4KpQ8": {
-  "channel": "hkgm",
-  "chars": 4820,
-  "duration_sec": 625,
-  "lang": "ko-orig",
-  "ok": true,
-  "source": "caption",
-  "title": "[박신영의 클로징벨 요것만-11월17일] 엔비디아 쇼크에 나스닥 2.5% 급락",
-  "uploaded_epoch": 1794865581
  },
  "bc_NpLuwrKI": {
   "channel": "hkgm",
