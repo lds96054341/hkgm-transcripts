@@ -971,11 +971,15 @@
  },
  "MhuUMYbVhpQ": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "pending": "live",
+  "chars": 13865,
+  "coverage": 0.98,
+  "duration_sec": 1869,
+  "lang": "whisper-small",
+  "live_record": true,
+  "ok": true,
+  "source": "audio",
   "title": "[김현석의 월나우-1월1일] 트럼프가 망친 마지막 날...\"다리오 황제\" 삭스의 비판 | 앤트로픽 6% 폭락 2027-01-01 07:12",
-  "uploaded_epoch": 1798752855
+  "uploaded_epoch": 1798755300
  },
  "MvwuqXhhCEw": {
   "channel": "hkgm",
