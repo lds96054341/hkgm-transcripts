@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-30T23:24:22+00:00",
- "last_run_kst": "2026-12-31 08:24:22 KST",
+ "last_run_utc": "2026-12-31T01:53:49+00:00",
+ "last_run_kst": "2026-12-31 10:53:49 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -32,11 +32,6 @@
   {
    "id": "qaMhumekH8c",
    "channel": "hkwowtv",
-   "state": "cached"
-  },
-  {
-   "id": "OtXWjAXFYq8",
-   "channel": "hkgm",
    "state": "cached"
   },
   {
@@ -108,6 +103,11 @@
    "id": "jil30yHje-M",
    "channel": "hkgm",
    "state": "cached"
+  },
+  {
+   "id": "2EumXOsOZwg",
+   "channel": "hkgm",
+   "state": "cached"
   }
  ],
  "whisper_used": 0,
@@ -128,7 +128,7 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 353.1,
+   "days_left": 353.0,
    "note": ""
   },
   "pot_provider": "ok",
