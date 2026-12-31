@@ -146,10 +146,13 @@
  },
  "22uVx5GruWU": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "AI You Can't Buy Even With Money… Altman’s Grip on the ‘Right to Distribute Intelligence’ | Kim I...",
-  "uploaded_epoch": 0
+  "chars": 5811,
+  "duration_sec": 670,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "돈 있어도 못 쓰는 AI…올트먼이 쥔 ‘지능 배분권’ | 김인엽의 실리콘밸리나우",
+  "uploaded_epoch": 1798707613
  },
  "23_PT9890gw": {
   "channel": "hkgm",
