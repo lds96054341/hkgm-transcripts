@@ -1742,10 +1742,13 @@
  },
  "ezwd13JDtHs": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
-  "title": "[Park Shin-young's Pre-Market Briefing - Dec 31] Trump's Year-End Surprise... Will It Fuel More I...",
-  "uploaded_epoch": 0
+  "chars": 18078,
+  "duration_sec": 2562,
+  "lang": "ko-orig",
+  "ok": true,
+  "source": "caption",
+  "title": "[박신영의 개장전 요것만-12월31일] 트럼프의 연말 기습…인플레 더 불붙나 | 팔란티어, 내년 두 배 성장할 사업은?",
+  "uploaded_epoch": 1798729644
  },
  "fJ3ZHajGiBI": {
   "channel": "hkgm",
