@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2026-12-31T22:12:05+00:00",
- "last_run_kst": "2027-01-01 07:12:05 KST",
+ "last_run_utc": "2027-01-01T02:04:09+00:00",
+ "last_run_kst": "2027-01-01 11:04:09 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -37,16 +37,7 @@
   {
    "id": "RkG5y8QEN_E",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "caption",
-   "lang": "ko-orig",
-   "chars": 6023
-  },
-  {
-   "id": "MhuUMYbVhpQ",
-   "channel": "hkgm",
-   "state": "live_pending",
-   "error": "LIVE: 라이브 진행 중 — 방송이 끝난 뒤 다음 실행에서 다시 시도"
+   "state": "cached"
   },
   {
    "id": "ezwd13JDtHs",
@@ -112,6 +103,11 @@
    "id": "wcxmJcmEQUo",
    "channel": "hkgm",
    "state": "cached"
+  },
+  {
+   "id": "chrdD2LBDvA",
+   "channel": "hkgm",
+   "state": "cached"
   }
  ],
  "whisper_used": 0,
@@ -132,19 +128,19 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 352.1,
+   "days_left": 352.0,
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.10 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.10 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
   "bot_blocked": 0,
   "caption_bot_blocked": 0,
   "audio_disabled": false,
-  "fetched": 1,
-  "by_caption": 1,
+  "fetched": 0,
+  "by_caption": 0,
   "failed": 0,
-  "live_pending": 1,
+  "live_pending": 0,
   "live_record": "ok",
   "whisper_errors": 0,
   "warnings": []
