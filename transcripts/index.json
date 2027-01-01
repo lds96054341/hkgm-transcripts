@@ -719,10 +719,13 @@
  },
  "Ew2eXLYWLX8": {
   "channel": "hkgm",
-  "duration_sec": 0,
-  "ok": false,
+  "chars": 10606,
+  "duration_sec": 1606,
+  "lang": "whisper-small",
+  "ok": true,
+  "source": "audio",
   "title": "[플러스 라이브-1월 2일] 새해 월가 덮친 두 가지 변수...트럼프의 다음 공격은?",
-  "uploaded_epoch": 0
+  "uploaded_epoch": 1798841565
  },
  "F5UnJyLdP38": {
   "channel": "hkgm",
