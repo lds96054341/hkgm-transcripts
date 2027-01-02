@@ -1,6 +1,6 @@
 {
- "last_run_utc": "2027-01-01T22:12:10+00:00",
- "last_run_kst": "2027-01-02 07:12:10 KST",
+ "last_run_utc": "2027-01-02T02:10:20+00:00",
+ "last_run_kst": "2027-01-02 11:10:20 KST",
  "channels": {
   "hkwowtv": {
    "name": "한국경제TV",
@@ -35,12 +35,15 @@
    "state": "cached"
   },
   {
+   "id": "7pJCohq1Bvo",
+   "channel": "hkgm",
+   "state": "no_subtitle",
+   "error": "ted format is not available\n || [audio/default] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 7pJCohq1Bvo: Sign in to confirm you’re not a bot. This helps protect o | [audio/tv] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 7pJCohq1Bvo: Sign in to confirm you’re not a bot. This helps protect o | [audio/web_safari] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 7pJCohq1Bvo: Sign in to confirm you’re not a bot. This helps protect o | [audio/mweb] WARNING: [youtube] No title found in player responses; falli / ERROR: [youtube] 7pJCohq1Bvo: Sign in to confirm you’re not a bot. This helps protect o"
+  },
+  {
    "id": "Ew2eXLYWLX8",
    "channel": "hkgm",
-   "state": "fetched",
-   "source": "audio",
-   "lang": "whisper-small",
-   "chars": 10606
+   "state": "cached"
   },
   {
    "id": "RkG5y8QEN_E",
@@ -106,11 +109,6 @@
    "id": "bc_NpLuwrKI",
    "channel": "hkgm",
    "state": "cached"
-  },
-  {
-   "id": "wcxmJcmEQUo",
-   "channel": "hkgm",
-   "state": "cached"
   }
  ],
  "whisper_used": 1,
@@ -131,21 +129,25 @@
     "__Secure-3PSID"
    ],
    "nearest_expiry_kst": "2027-12-19 10:06 KST",
-   "days_left": 351.1,
+   "days_left": 351.0,
    "note": ""
   },
   "pot_provider": "ok",
-  "js_runtime": "ok deno=2.9.10 ejs=0.9.0 ffmpeg=6.1.1-3ubuntu5",
+  "js_runtime": "ok deno=2.9.10 ejs=0.9.0 ffmpeg=8.0.1-3ubuntu2",
   "ejs_failures": 0,
-  "bot_blocked": 0,
-  "caption_bot_blocked": 0,
+  "bot_blocked": 1,
+  "caption_bot_blocked": 1,
   "audio_disabled": false,
-  "fetched": 1,
+  "fetched": 0,
   "by_caption": 0,
-  "failed": 0,
+  "failed": 1,
   "live_pending": 0,
-  "live_record": "ok",
+  "live_record": "월나우 방송 없음 — 오늘 채널에 월나우가 올라오지 않음(집 노트북 녹음 실행이 마감까지 확인, https://github.com/lds96054341/hkgm-transcripts/actions/runs/53191685257)",
   "whisper_errors": 0,
-  "warnings": []
+  "warnings": [
+   "월나우 방송 없음 — 오늘 채널에 월나우가 올라오지 않음(집 노트북 녹음 실행이 마감까지 확인, https://github.com/lds96054341/hkgm-transcripts/actions/runs/53191685257)",
+   "YouTube 봇 차단 — 자막 경로도 막힘(영상 1건, 음성 경로 1회). 쿠키 세션 무효화 또는 러너 IP 차단 — YT_COOKIES 시크릿 갱신이 필요할 수 있습니다.",
+   "이번 회차 신규 수집 0건(실패 1건) — 리포트는 기사 기반으로 작성해야 합니다."
+  ]
  }
 }
